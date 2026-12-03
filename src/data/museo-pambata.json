@@ -1,0 +1,69 @@
+{
+  "title": "Museo Pambata: Tickets, Hours & a Family Visit Before Baywalk",
+  "description": "Plan Museo Pambata in Ermita: current visiting days, admission options, interactive exhibits, family access questions and a separate Baywalk stop.",
+  "checked": "2 December 2026",
+  "sections": [
+    {
+      "id": "choose-the-museum",
+      "heading": "A children’s museum, with its own visit plan",
+      "paragraphs": [
+        "Museo Pambata is an interactive children’s museum at Roxas Boulevard corner South Drive in Ermita, Manila. It is a separate institution from the National Museum complex. Use the full museum name when arranging your destination so that you arrive at the place you intend to visit.",
+        "Its focus is learning through experience, with exhibits about Filipino culture, childhood and the environment. For a family day, choose activities around your children’s interests rather than trying to finish every exhibit. This is an independent planning guide, not a ticket seller or a museum-operated website."
+      ],
+      "sources": [{"label": "About Museo Pambata", "url": "https://www.museopambata.com.ph/"}]
+    },
+    {
+      "id": "hours-and-admission",
+      "heading": "Check the listed days and admission option",
+      "paragraphs": [
+        "The operator currently lists Friday and Saturday, 10:00 AM–5:00 PM, and Sunday, 1:00–5:00 PM. For another date, a school visit or a temporary change, contact the museum before setting out. Do not carry an older Tuesday-to-Sunday schedule into your plans.",
+        "The listed admission options are ₱450 per person for general entry, or ₱650 per person for a guided tour, storytelling and arts-and-crafts option. Children under two and teachers with valid ID enter free. The operator also lists PWD and senior discounts with valid identification. Check the current visitor page before paying or arranging a group."
+      ],
+      "sources": [{"label": "Official visiting information and admission rates", "url": "https://www.museopambata.com.ph/getting-here"}]
+    },
+    {
+      "id": "booking",
+      "heading": "Walk-ins, advance booking and special programmes",
+      "paragraphs": [
+        "The visitor page allows walk-ins and mentions advance booking through Klook. For a guided service, school group or a particular activity, ask the museum to confirm arrangements for your date. A general-admission visit does not establish that every workshop or performance is running.",
+        "The museum’s events page directs tour and event enquiries to PJ at pj@museopambata.com.ph. Use that contact for programme questions rather than importing the National Museum’s group size, free-entry policy or reservation rules: those belong to another institution."
+      ],
+      "sources": [{"label": "Official visitor page", "url": "https://www.museopambata.com.ph/getting-here"}, {"label": "Tour and event enquiries", "url": "https://www.museopambata.com.ph/events"}]
+    },
+    {
+      "id": "what-children-can-do",
+      "heading": "Choose a few themes to explore together",
+      "paragraphs": [
+        "The current Explore page includes Kalikasan for the environment, Himig for music, Habi for weaving and Karagatan for sea life. Parian looks at a historic market, Pamayanan at community history, and the body-systems display introduces how organs work together. Ask staff which exhibits are available and how to use them.",
+        "The museum also describes storytelling, craft workshops and the outdoor Bahay Pukyutan play space. Choose one or two themes your children enjoy, take breaks as needed and leave room for an activity you discover on arrival. The outdoor area means that a museum day is not necessarily entirely sheltered; check the weather as well as the day’s programme."
+      ],
+      "sources": [{"label": "Current exhibits, workshops and outdoor play", "url": "https://www.museopambata.com.ph/explore"}]
+    },
+    {
+      "id": "arrival-and-family-access",
+      "heading": "Find the right building and check your access needs",
+      "paragraphs": [
+        "Use the museum-specific map below and the operator’s Roxas Boulevard–South Drive location. It identifies Museo Pambata, not the general Baywalk or the National Museum complex. Follow current staff directions for the entrance and drop-off in use.",
+        "The museum directory lists parking and wheelchair access, but that does not confirm an available parking bay, a suitable route between every space, a working lift, a changing area or a stroller policy for your visit. Tell the museum what your family needs and confirm those arrangements in advance. The historical photograph on this page is not evidence of present access conditions."
+      ],
+      "sources": [{"label": "Operator location and contact information", "url": "https://www.museopambata.com.ph/getting-here"}, {"label": "Museum directory facilities listing", "url": "https://www.visitmuseums.ph/listings/museo-pambata-foundation-inc"}]
+    },
+    {
+      "id": "combine-with-baywalk",
+      "heading": "Plan Baywalk as a separate stop",
+      "paragraphs": [
+        "A flexible sequence is a museum visit first, a break, then a waterfront stop if the children still have energy and the weather suits. Choose the Baywalk stretch you actually want: a route to Dolomite Beach is different from one to the Malate end of the promenade.",
+        "Check a current walking or driving route from the exit you use, allowing for road crossings, heat, rain and traffic. No measured walking time, fixed fare or continuous accessible route has been verified for this guide. Check the waterfront’s own access arrangements; museum opening hours do not establish beach gate hours."
+      ],
+      "sources": []
+    }
+  ],
+  "faq": [
+    {"q": "When is Museo Pambata open for a regular visit?", "a": "The operator currently lists Friday and Saturday, 10 AM–5 PM, and Sunday, 1–5 PM. Contact the museum for another date, a group arrangement or a temporary schedule change."},
+    {"q": "How much is admission, and who enters free?", "a": "Listed prices are ₱450 general admission or ₱650 for the guided-tour, storytelling and arts-and-crafts option. Children under two and teachers with valid ID enter free; eligible PWD and senior discounts require ID. Recheck current rates before your visit."},
+    {"q": "Do we need to reserve before arriving?", "a": "The official page lists walk-ins and advance Klook booking. Contact the museum directly about school groups, guided services or a particular programme rather than assuming a general ticket confirms those arrangements."},
+    {"q": "What can children explore at the museum?", "a": "Current themes include nature, sea life, music, weaving, a historic market, community history and body systems. The operator also describes workshops and outdoor play. Check what is available on your chosen day."},
+    {"q": "Can we visit with a stroller or wheelchair?", "a": "Ask the museum to confirm the route, entrance and facilities you need. A directory lists wheelchair access and parking, but this guide has not verified every route, a lift, changing facilities or the stroller policy. The 2011 photo is a historical view."},
+    {"q": "Can we combine Museo Pambata with Baywalk?", "a": "Plan them as separate stops and keep the day flexible. Choose your waterfront destination, check a current route and the weather, and confirm waterfront access separately. No fixed walk time or continuous accessible connection is claimed here."}
+  ]
+}

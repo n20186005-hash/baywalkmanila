@@ -8,6 +8,8 @@ interface Props {
   ogImage?: string;
   ogImageAlt?: string;
   canonical?: string;
+  ogTitle?: string;
+  ogDescription?: string;
 }
 
 const DEFAULT_TITLE = `${ENTITY.fullName} (${ENTITY.shortName}) & Dolomite Beach: Free Entry, Hours & Sunset`;
@@ -34,8 +36,8 @@ const ogImageUrl = ogImage.startsWith('http')
   ? ogImage
   : new URL(ogImage, siteUrl).toString();
 
-const ogTitle = `${ENTITY.fullName} (${ENTITY.shortName}) — Free Entry, Hours, Sunset & Map`;
-const ogDescription = `Free-entry visitor guide to ${ENTITY.fullName} in ${ENTITY.city}, ${ENTITY.stateProvince}, ${ENTITY.country}: entrance fee, opening hours, Thursday closure, best sunset time, no swimming and night visits.`;
+const ogTitle = Astro.props.ogTitle ?? `${ENTITY.fullName} (${ENTITY.shortName}) — Free Entry, Hours, Sunset & Map`;
+const ogDescription = Astro.props.ogDescription ?? `Free-entry visitor guide to ${ENTITY.fullName} in ${ENTITY.city}, ${ENTITY.stateProvince}, ${ENTITY.country}: entrance fee, opening hours, Thursday closure, best sunset time, no swimming and night visits.`;
 ---
 <!doctype html>
 <html lang="en-PH">

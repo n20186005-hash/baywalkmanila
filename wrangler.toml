@@ -1,5 +1,5 @@
-name = "manila-baywalk"
-main = "dist/_worker.js/index.js"
+name = "baywalkmanila"
+main = "@astrojs/cloudflare/entrypoints/server"
 compatibility_date = "2026-08-01"
 compatibility_flags = ["nodejs_compat"]
 

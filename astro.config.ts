@@ -1,5 +1,4 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
 import sitemap from '@astrojs/sitemap';
 import cloudflare from '@astrojs/cloudflare';
 import process from 'node:process';
@@ -10,13 +9,11 @@ export default defineConfig({
   site: site,
   trailingSlash: 'always',
   output: 'server',
+  session: false,
   adapter: cloudflare({
     imageService: 'passthrough',
   }),
   integrations: [
-    tailwind({
-      applyBaseStyles: false,
-    }),
     ...(site ? [sitemap({ customPages: [`${site.replace(/\/$/, '')}/`] })] : []),
   ],
 });
