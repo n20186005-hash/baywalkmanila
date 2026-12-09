@@ -1,0 +1,20 @@
+---
+import { getNearbyVisit } from '../data/nearby-visits';
+interface Props {
+  slug: string;
+  name: string;
+  address: string;
+  city?: string;
+  map: string;
+}
+const { slug, name, address, city = 'Manila', map } = Astro.props;
+const { practical } = getNearbyVisit(slug);
+---
+<div class="mt-5 space-y-3 text-sm text-ocean-mid">
+  <p class="font-medium">{address}, {city}</p>
+  <ul class="flex flex-wrap gap-2" aria-label="Visit essentials">
+    <li><a href="#opening-hours" class="chip bg-white underline">{practical.hoursLabel}</a></li>
+    <li><a href="#visitor-reviews" class="chip bg-white underline">Ratings and reviews</a></li>
+    <li><a href={map} class="chip bg-ocean-deep text-white">Open {name} in Google Maps ↗</a></li>
+  </ul>
+</div>

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import NearbyVisit from './NearbyVisit.astro';
+import NearbyQuickFacts from './NearbyQuickFacts.astro';
 import { getNearbyVisit } from '../data/nearby-visits';
 
 type Photo = {
@@ -51,15 +52,12 @@ const schema = {
       <nav aria-label="Breadcrumb" class="mb-6 text-sm"><a href="/" class="underline">Baywalk Manila</a> / {name}</nav>
       <h1 class="font-display text-3xl font-semibold text-ocean-deep sm:text-4xl">{name}</h1>
       <p class="mt-4 text-lg text-ocean-mid">{description}</p>
-      <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-ocean-mid">
-        <span>{address}, {city}</span>
-        <a href={map} class="font-medium underline">Open {name} on Google Maps ↗</a>
-      </div>
+      <NearbyQuickFacts {slug} {name} {address} {city} {map} />
       <figure class="my-8">
         <img data-guide-photo src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} class="h-auto max-h-80 w-full rounded-2xl object-contain bg-sand-light" />
         <figcaption class="mt-3 text-xs">{photo.year && `${photo.year}. `}{photo.author}, <a class="underline" href={photo.source}>Wikimedia Commons</a>, {licenseUrl ? <a class="underline" href={licenseUrl}>{license}</a> : license}. {photo.changed ? 'Resized for display.' : 'Original file unchanged.'}</figcaption>
       </figure>
-      <NearbyVisit {slug} {name} />
+      <NearbyVisit {slug} {name} {address} {city} {map} />
       <div class="space-y-7 text-ocean-mid">
         <slot />
       </div>

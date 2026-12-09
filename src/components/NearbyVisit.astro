@@ -4,24 +4,85 @@ import { getNearbyVisit } from '../data/nearby-visits';
 interface Props {
   slug: string;
   name: string;
+  address: string;
+  city?: string;
+  map: string;
 }
 
-const { slug, name } = Astro.props;
+const { slug, name, address, city = 'Manila', map } = Astro.props;
 const visit = getNearbyVisit(slug);
+const { practical } = visit;
+const facts = [
+  ['Place', name],
+  ['Type', practical.category],
+  ['Address', `${address}, ${city}, Philippines`],
+  ['Managed by', visit.operator],
+  ['Suggested visit', practical.duration],
+  ['Visit schedule', practical.hoursLabel],
+  ...(practical.phone ? [['Visitor contact', practical.phone]] : []),
+];
 ---
-<section class="my-8 rounded-2xl border border-sand-warm bg-white p-5 sm:p-7" aria-labelledby="about-attraction">
-  <h2 id="about-attraction" class="font-display text-2xl text-ocean-deep">About {name}</h2>
-  <p class="mt-2 text-sm text-ocean-mid">Managed by <a class="font-medium underline" href={visit.source}>{visit.operator}</a></p>
-  <p class="mt-3 leading-relaxed text-ocean-mid">{visit.background}{visit.historySource && <> <a class="underline" href={visit.historySource}>Historical source</a></>}</p>
-</section>
-<div class="my-8 space-y-7 text-ocean-mid">
-  <section>
-    <h2 class="mb-2 font-display text-2xl text-ocean-deep">{visit.observation.heading}</h2>
+<div class="my-8 space-y-8 text-ocean-mid">
+  <section aria-labelledby="discover-intro">
+    <h2 id="discover-intro" class="mb-2 font-display text-2xl text-ocean-deep">Discover {name}</h2>
+    <p class="leading-relaxed">{practical.intro}</p>
+    <div class="mt-5 grid gap-4 sm:grid-cols-2">
+      <section class="rounded-xl border border-sand-warm p-4">
+        <h3 class="mb-2 font-semibold text-ocean-deep">Visit tips</h3>
+        <ul class="list-disc space-y-2 pl-5">{practical.tips.map((tip) => <li>{tip}</li>)}</ul>
+      </section>
+      <section class="rounded-xl border border-sand-warm p-4">
+        <h3 class="mb-2 font-semibold text-ocean-deep">Highlights</h3>
+        <ul class="list-disc space-y-2 pl-5">{practical.highlights.map((highlight) => <li>{highlight}</li>)}</ul>
+      </section>
+    </div>
+  </section>
+
+  <section class="rounded-2xl border border-sand-warm bg-white p-5 sm:p-7" aria-labelledby="about-attraction">
+    <h2 id="about-attraction" class="font-display text-2xl text-ocean-deep">About {name}</h2>
+    <p class="mt-2 text-sm text-ocean-mid">Managed by <a class="font-medium underline" href={visit.source}>{visit.operator}</a></p>
+    <p class="mt-3 leading-relaxed text-ocean-mid">{visit.background}{visit.historySource && <> <a class="underline" href={visit.historySource}>Historical source</a></>}</p>
+  </section>
+  <section aria-labelledby="basic-information">
+    <h2 id="basic-information" class="mb-3 font-display text-2xl text-ocean-deep">Basic information</h2>
+    <table aria-labelledby="basic-information" class="w-full table-fixed border-collapse text-left text-sm sm:text-base">
+      <tbody class="divide-y divide-sand-warm border-y border-sand-warm">
+        {facts.map(([label, value]) => (
+          <tr>
+            <th scope="row" class="w-2/5 py-3 pr-3 align-top font-medium text-ocean-deep sm:w-1/3">{label}</th>
+            <td class="break-words py-3 align-top">{value}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </section>
+  <section aria-labelledby="opening-hours" class="anchor-offset">
+    <h2 id="opening-hours" class="mb-2 font-display text-2xl text-ocean-deep">Opening hours</h2>
+    <p class="leading-relaxed">{practical.hours}</p>
+  </section>
+  <section aria-labelledby="admission">
+    <h2 id="admission" class="mb-2 font-display text-2xl text-ocean-deep">Tickets and admission</h2>
+    <p class="leading-relaxed">{practical.admission}</p>
+    <p class="mt-2"><a class="underline" href={practical.visitorUrl}>Official visitor information</a></p>
+  </section>
+  <section aria-labelledby="getting-to-attraction">
+    <h2 id="getting-to-attraction" class="mb-2 font-display text-2xl text-ocean-deep">Getting there and walking the site</h2>
+    <p class="leading-relaxed">{visit.route}</p>
+  </section>
+  <section aria-labelledby="what-to-look-for">
+    <h2 id="what-to-look-for" class="mb-2 font-display text-2xl text-ocean-deep">What to look for</h2>
+    <h3 class="mb-2 font-semibold text-ocean-deep">{visit.observation.heading}</h3>
     <p class="leading-relaxed">{visit.observation.copy}</p>
   </section>
-  <section>
-    <h2 class="mb-2 font-display text-2xl text-ocean-deep">Getting there and walking the site</h2>
-    <p class="leading-relaxed">{visit.route}</p>
+  <section aria-labelledby="suggested-route">
+    <h2 id="suggested-route" class="mb-2 font-display text-2xl text-ocean-deep">Suggested visiting route</h2>
+    <ol class="list-decimal space-y-2 pl-5 leading-relaxed">
+      {practical.steps.map((step) => <li>{step}</li>)}
+    </ol>
+  </section>
+  <section aria-labelledby="visitor-notes">
+    <h2 id="visitor-notes" class="mb-2 font-display text-2xl text-ocean-deep">Visitor guidelines</h2>
+    <p class="leading-relaxed">{practical.visitorNotes}</p>
   </section>
   <section>
     <h2 class="mb-2 font-display text-2xl text-ocean-deep">Where to take photos</h2>
@@ -39,5 +100,19 @@ const visit = getNearbyVisit(slug);
         </figcaption>
       </figure>
     )}
+  </section>
+  <section aria-labelledby="where-to-stay">
+    <h2 id="where-to-stay" class="mb-2 font-display text-2xl text-ocean-deep">Where to stay</h2>
+    <p class="leading-relaxed">{practical.stay}</p>
+  </section>
+  <section aria-labelledby="visitor-reviews" class="anchor-offset">
+    <h2 id="visitor-reviews" class="mb-2 font-display text-2xl text-ocean-deep">Visitor ratings and reviews</h2>
+    <p class="leading-relaxed">Sort by most recent for reports about queues, entrance instructions and changes that affect your visit.</p>
+    <p class="mt-2"><a href={map} class="underline">See current visitor ratings and reviews for {name} on Google Maps ↗</a></p>
+  </section>
+  <section aria-labelledby="location-guide" class="rounded-xl border border-sand-warm p-5">
+    <h2 id="location-guide" class="mb-2 font-display text-2xl text-ocean-deep">Address and directions</h2>
+    <p>{address}, {city}, Philippines</p>
+    <p class="mt-2"><a href={map} class="font-medium underline">Get directions to {name} on Google Maps ↗</a></p>
   </section>
 </div>

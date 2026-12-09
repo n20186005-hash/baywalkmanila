@@ -2,8 +2,10 @@
 export const prerender = true;
 import BaseLayout from '../layouts/BaseLayout.astro';
 import NearbyVisit from '../components/NearbyVisit.astro';
+import NearbyQuickFacts from '../components/NearbyQuickFacts.astro';
 import { getNearbyVisit } from '../data/nearby-visits';
 const visit = getNearbyVisit('fort-santiago');
+const address = 'Santa Clara Street, Intramuros';
 const url = 'https://baywalkmanila.com/fort-santiago/';
 const map = 'https://www.google.com/maps/search/?api=1&query=Fort+Santiago+Manila&query_place_id=ChIJvZ4MeBbKlzMRQ7CLeMYOQ80';
 const faq = [
@@ -24,9 +26,9 @@ const schema = {'@context':'https://schema.org','@graph':[
 <article class="container-wide py-10 sm:py-14"><div class="max-w-3xl mx-auto">
 <nav aria-label="Breadcrumb" class="mb-6 text-sm"><a href="/" class="underline">Baywalk Manila</a> / Fort Santiago</nav>
 <header><span class="chip bg-sunset-orange/10 text-sunset-orange mb-4">Nearby Attractions · History</span><h1 class="font-display text-3xl sm:text-4xl font-semibold text-ocean-deep">Fort Santiago: a historic stop in Intramuros</h1><p class="mt-4 text-lg text-ocean-mid">Explore the fort grounds, orient yourself at the visitor center and plan a separate waterfront stop.</p></header>
-<p class="mt-4 text-sm"><a class="font-medium underline" href={map}>Open Fort Santiago on Google Maps ↗</a></p>
+<NearbyQuickFacts slug="fort-santiago" name="Fort Santiago" {address} {map} />
 <figure class="my-8"><img src="/gallery/fort-santiago-gate-2005.jpg" width="1712" height="2288" alt="Fort Santiago gate photographed in 2005" class="h-auto max-h-80 w-full rounded-2xl object-contain bg-sand-light"/><figcaption class="mt-3 text-xs">Fort Santiago gate, 2005. Photograph by Drumlanrig, <a class="underline" href="https://commons.wikimedia.org/wiki/File:Fort_Santiago_Gate.jpg">Wikimedia Commons</a>, public domain. Historical image; follow current site directions for entry.</figcaption></figure>
-<NearbyVisit slug="fort-santiago" name="Fort Santiago" />
+<NearbyVisit slug="fort-santiago" name="Fort Santiago" {address} {map} />
 <section class="mb-8"><h2 class="font-display text-2xl">Plan the visit</h2><p class="mt-3">The fort is a historic site with open grounds and a visitor center. The administration also identifies Museo ni Rizal inside the fort. Allow time for both if the museum is open on your chosen day; its schedule is separate from the fort’s.</p><p class="mt-3">Before leaving, check the administration’s <a class="underline" href="https://intramuros.gov.ph/hours/">current hours, last entry and fees</a> and its <a class="underline" href="https://intramuros.gov.ph/mnr/">Museo ni Rizal information</a>. Carry water and protection from sun or rain. For accessibility or a particular route through the grounds, contact the site before visiting.</p></section>
 <section><h2 class="font-display text-2xl">Visitor questions</h2><div class="divide-y divide-sand-warm border-y border-sand-warm">{faq.map(([q,a])=><details class="py-4"><summary class="font-medium cursor-pointer">{q}</summary><p class="mt-3">{a}</p></details>)}</div></section>
 <nav aria-label="Related guides" class="mt-10"><h2 class="font-display text-2xl">Continue planning</h2><p class="mt-3"><a class="underline" href="/">Baywalk waterfront guide</a> · <a class="underline" href="/intramuros/">Intramuros guide</a> · <a class="underline" href="/museo-pambata/">Museo Pambata</a> · <a class="underline" href="/casa-manila/">Casa Manila</a></p><p class="mt-3"><a class="underline" href="/manila-cathedral/">Manila Cathedral visitor guide</a></p></nav>

@@ -1,0 +1,1061 @@
+{
+  "fort-santiago": {
+    "category": "Fortifications and the Rizal Shrine",
+    "duration": "90 minutes to 2 hours",
+    "hoursLabel": "Weekdays from 8 AM; weekends from 6 AM",
+    "hours": "Monday to Friday 8 AM–10 PM, regular last entry at 8 PM. Saturday and Sunday 6 AM–10 PM, regular last entry at 8:30 PM. Use a daytime arrival for the Rizal Shrine and visitor centre.",
+    "admission": "₱75 standard; ₱50 for eligible students, seniors and people with disabilities. Bring proof of eligibility.",
+    "visitorUrl": "https://intramuros.gov.ph/hours/",
+    "intro": "Walk in from Santa Clara Street and the fort reveals itself in layers: the open square first, the carved gate next and the river defences farther in. Make time for the Rizal Shrine before returning to the open grounds.",
+    "tips": [
+      "Go in daylight for the plaza, gate and museum together.",
+      "Read the fort map at the visitor centre before choosing stairs or rampart paths."
+    ],
+    "highlights": [
+      "Carved entrance and moat crossing",
+      "Plaza Moriones and José Rizal’s final days"
+    ],
+    "steps": [
+      "Begin at the Santa Clara ticket entrance and cross Plaza Moriones.",
+      "Stop on the public approach to read the fort gate before crossing.",
+      "Visit the Rizal Shrine, then follow signed riverside paths back toward the exit."
+    ],
+    "visitorNotes": "Keep to marked routes near the earthworks and walls. Carry water for the open plaza and allow separate museum time.",
+    "stay": "Stay near Intramuros for an early fort visit and an easy walk to Plaza Roma. Choose Ermita for a second day on Roxas Boulevard.",
+    "faq": [
+      {
+        "question": "Does a late fort ticket include the shrine?",
+        "answer": "Treat Museo ni Rizal as a separate opening-hours decision. Visit it first in daylight if it is the focus of your trip."
+      },
+      {
+        "question": "Where can we pause before the historic gate?",
+        "answer": "Use Plaza Moriones before the crossing. Set a rendezvous away from the ticket queue so everyone can find it."
+      }
+    ]
+  },
+  "casa-manila": {
+    "category": "House museum and courtyard",
+    "duration": "45–75 minutes",
+    "hoursLabel": "Tuesday–Sunday, 9 AM–6 PM",
+    "hours": "Tuesday to Sunday 9 AM–6 PM, with last entry at 5 PM. Closed Monday.",
+    "admission": "The Casa Manila visitor page lists ₱75 standard and ₱50 for eligible concessions. Bring valid identification for discounted admission.",
+    "visitorUrl": "https://intramuros.gov.ph/cmm/",
+    "intro": "The courtyard is the best place to read the plan of the house. From the fountain, look back at the stone base and timber upper floor. Once upstairs, window light and the size of the rooms help explain how the household used them.",
+    "tips": [
+      "Allow time for the upstairs sequence. Ask for the ground-level option if stairs are unsuitable.",
+      "Visit San Agustin across the street as a second stop with its own access rules."
+    ],
+    "highlights": [
+      "Fountain courtyard and stone-paved zaguan",
+      "Capiz-shell windows and formal upstairs rooms"
+    ],
+    "steps": [
+      "Find Plaza San Luis at Real and General Luna streets and locate the house museum entrance.",
+      "Pause at the fountain and look up at how the upper rooms face the courtyard.",
+      "Follow the signed rooms upstairs. Look for the carved Ah-Tay bed and the light filtered by the capiz windows before continuing to the dining and service areas."
+    ],
+    "visitorNotes": "Ask staff about indoor photography and keep the timber stairs clear. Ask at the desk about accessible parts of the route before paying.",
+    "stay": "An Intramuros room near General Luna puts the house and neighbouring church within a short daytime walk. Stay in Ermita if you want the bay for the evening.",
+    "faq": [
+      {
+        "question": "Is Plaza San Luis the name to give a driver?",
+        "answer": "Use Casa Manila Museum at Plaza San Luis, with the Real and General Luna intersection. That narrows the approach to the house museum."
+      },
+      {
+        "question": "What should I show children in the upstairs rooms?",
+        "answer": "Have them compare the light through capiz panes with a clear window and look at the dining room to see where guests would have gathered."
+      }
+    ]
+  },
+  "baluarte-san-diego": {
+    "category": "Bastion, garden and archaeological remains",
+    "duration": "45–60 minutes",
+    "hoursLabel": "Daily, 8 AM–5 PM",
+    "hours": "Open daily 8 AM–5 PM. Arrive before the 4 PM last admission.",
+    "admission": "Use the Intramuros Administration’s bastion ticket information and bring proof for any concession you request at the gate.",
+    "visitorUrl": "https://intramuros.gov.ph/hours/",
+    "intro": "The garden gives you a moment to orient yourself before the masonry comes into view. Observe the concentric foundations first and then turn to the angular outer defences to see how the site developed.",
+    "tips": [
+      "Bring shoes with grip for damp stone surfaces.",
+      "Check at the entrance which higher paths are open before planning the climb."
+    ],
+    "highlights": [
+      "Circular remains of the earlier fort",
+      "Garden paths beside the walled city’s defences"
+    ],
+    "steps": [
+      "Enter the signed gate from Santa Lucia near Muralla Street.",
+      "Follow the paths in the lower garden and look for the official interpretation.",
+      "Go up only on an open signed route for a view of the masonry rings, then return by the garden."
+    ],
+    "visitorNotes": "Keep off historic walls and planting beds. Choose the lower paths for visitors who want fewer changes in level.",
+    "stay": "Stay in Intramuros for a walk between this bastion and the house museums. Ermita is practical for a separate bay or Rizal Park visit.",
+    "faq": [
+      {
+        "question": "Does the ticket also admit me to Fort Santiago?",
+        "answer": "Use separate admission for the two sites. Plan the bastion around its earlier last-entry time."
+      },
+      {
+        "question": "Can the masonry be seen after rain?",
+        "answer": "Use the open lower paths and viewing points first. Follow signs and staff directions if the higher route is closed."
+      }
+    ]
+  },
+  "museo-de-intramuros": {
+    "category": "Ecclesiastical art museum",
+    "duration": "60–90 minutes",
+    "hoursLabel": "Tuesday–Sunday, 9 AM–6 PM",
+    "hours": "Tuesday to Sunday 9 AM–6 PM, last entry at 4:30 PM. Closed Monday.",
+    "admission": "The agency lists ₱150 standard and ₱120 discounted for the paid Centro package that includes Museo de Intramuros. Ask the desk for the applicable admission and bring concession ID.",
+    "visitorUrl": "https://intramuros.gov.ph/hours/",
+    "intro": "Start outside, where the rebuilt San Ignacio frontage sets the scene. Then choose one sort of object in the galleries, such as carved figures or altar pieces, and follow how its materials and workmanship change across displays.",
+    "tips": [
+      "Prioritise one gallery theme when you have only an hour.",
+      "Leave time to read labels about provenance and original use."
+    ],
+    "highlights": [
+      "Reconstructed San Ignacio Church and Mission House",
+      "Philippine devotional sculpture and liturgical objects"
+    ],
+    "steps": [
+      "Use the museum pin at Anda and Arzobispo and ask for the ticketed museum route.",
+      "Look at the church frontage, then begin in the museum galleries.",
+      "Compare two objects of the same kind and finish in the visitor spaces included in your ticket."
+    ],
+    "visitorNotes": "Use the gallery signs for photography. Ask the admissions desk for the step-free route if your group needs it.",
+    "stay": "An Intramuros lodging base works for Museo, Casa Manila and the cathedral in one district. Choose Ermita for museums around Rizal Park as well.",
+    "faq": [
+      {
+        "question": "Can I see the visitor centre without a full museum visit?",
+        "answer": "The Intramuros Administration lists a free visitor-centre option. Ask for the paid museum ticket if you want its ecclesiastical collections."
+      },
+      {
+        "question": "Which entrance should our group use?",
+        "answer": "Use the museum’s Anda and Arzobispo approach, then follow the on-site signs for admission rather than walking straight into another gallery."
+      }
+    ]
+  },
+  "manila-cathedral": {
+    "category": "Cathedral and active place of worship",
+    "duration": "25–45 minutes",
+    "hoursLabel": "Plan around the parish service schedule",
+    "hours": "Use the cathedral’s Mass schedule to choose a worship visit or a quiet gap for sightseeing. Start with Plaza Roma while a service is underway.",
+    "admission": "Use the public plaza for a free exterior visit. For any organised group or special activity, use the cathedral office’s visitor information.",
+    "visitorUrl": "https://manilacathedral.com.ph/",
+    "intro": "See the postwar cathedral across Plaza Roma before moving up to the doors. The rose window, central arch and side tower are easier to make out as a composition from the far edge of the square.",
+    "tips": [
+      "Use the plaza for exterior viewing when services are underway.",
+      "Look up from the central doors to read how the façade is layered."
+    ],
+    "highlights": [
+      "Romanesque Revival façade and stone arches",
+      "Plaza Roma and the cathedral’s postwar rebuilding"
+    ],
+    "steps": [
+      "Arrive at Plaza Roma and take in the entire façade.",
+      "Approach from the side for the door sculpture and arch details.",
+      "If visitors are admitted, take a quiet look inside and then return to the square before the next stop."
+    ],
+    "visitorNotes": "Leave the central aisle and church doors clear and put the camera away during worship.",
+    "stay": "Look around Intramuros for accommodation if the cathedral and Fort Santiago are your morning stops. Ermita is a practical base for a mixed museums and Baywalk day.",
+    "faq": [
+      {
+        "question": "Where should we regroup after Mass?",
+        "answer": "Choose a visible edge of Plaza Roma, away from the entrance steps. Share the same cathedral pin with anyone arriving separately."
+      },
+      {
+        "question": "Which detail is easiest to see without going inside?",
+        "answer": "From the square, frame the rose window over the main arch. Then move closer to see the figures around the doors."
+      }
+    ]
+  },
+  "paco-park": {
+    "category": "Historic cemetery and public garden",
+    "duration": "35–60 minutes",
+    "hoursLabel": "Daily, 6 AM–6:30 PM",
+    "hours": "The National Parks Development Committee lists 6 AM–6:30 PM daily, including public holidays. Parish services and event access run separately.",
+    "admission": "Ask the park desk about current admission when planning a visit. An organised shoot or venue booking follows a separate NPDC process.",
+    "visitorUrl": "https://npdc.gov.ph/contact-us/",
+    "intro": "The park is circular, which gives an unhurried way to visit it. Look around the lower ring before heading toward the chapel and the marker of Rizal’s first burial.",
+    "tips": [
+      "Do the lower paths first for a simpler walk.",
+      "Keep chapel and event access separate from your park plans."
+    ],
+    "highlights": [
+      "Circular masonry walls and burial niches",
+      "Saint Pancratius Chapel and Rizal’s first burial site"
+    ],
+    "steps": [
+      "Enter on Belen Street and start on the lower paths.",
+      "Follow the curve of the niches toward the chapel and look for the burial marker.",
+      "Finish at the chapel frontage or use the signed public circuit back to the gate."
+    ],
+    "visitorNotes": "Walk around services and private functions instead of crossing gatherings. Ask the park about organised photography.",
+    "stay": "Stay in Paco or inland Ermita for this stop and nearby heritage buildings. The waterfront is a separate trip west.",
+    "faq": [
+      {
+        "question": "Should I look for the Rizal Monument here?",
+        "answer": "Look for the marker of Rizal’s first burial. The familiar public monument is in Rizal Park and makes a separate stop."
+      },
+      {
+        "question": "Where should I start with a stroller?",
+        "answer": "Ask which lower entry and paths are open, then loop along the ground-level walks. The walls are easy to appreciate without using the stairs."
+      }
+    ]
+  },
+  "metropolitan-theater": {
+    "category": "Art Deco theatre and scheduled tours",
+    "duration": "45–90 minutes for sightseeing or a tour; allow the event’s running time for shows",
+    "hoursLabel": "Visitor office Monday–Thursday, 9 AM–4 PM",
+    "hours": "The visitor office lists Monday to Thursday 9 AM–4 PM. Tours and performances operate on their own calendar, including outside those hours.",
+    "admission": "Select a public tour, private tour or performance first, then use that programme’s booking and price information.",
+    "visitorUrl": "https://met.ncca.gov.ph/",
+    "intro": "From Padre Burgos Avenue, start with the stained-glass panel and trace the vertical ornament outward. The façade gives you a good visit on its own; the foyer and stage need an event or venue tour.",
+    "tips": [
+      "Book the performance or tour before arranging the rest of the day.",
+      "Use Arroceros Forest Park as a short daylight pairing on the Lawton side."
+    ],
+    "highlights": [
+      "Art Deco frontage by Juan and Arcadio Arellano",
+      "Restored performance venue and official visitor tours"
+    ],
+    "steps": [
+      "Arrive on the Lawton side and identify the signed venue entrance.",
+      "Take in the façade and photograph the ornament from the public approach.",
+      "Check in for a booked performance or tour and follow the venue’s permitted route."
+    ],
+    "visitorNotes": "Keep the arrival doors clear and use the event instructions for bags, recording and late entry.",
+    "stay": "Choose Ermita or Intramuros for a day at the Met and nearby civic landmarks. For an evening show, plan return transport from the signed approach.",
+    "faq": [
+      {
+        "question": "Do office hours guarantee immediate access to the auditorium?",
+        "answer": "Use a booked tour or a performance for interior access. Office hours cover enquiries."
+      },
+      {
+        "question": "How should a group register for a public tour?",
+        "answer": "Have each visitor use a separate email, as required by the public-tour instructions. Use a private tour enquiry for coordinated groups."
+      }
+    ],
+    "phone": "(02) 8712 7589"
+  },
+  "san-agustin-church": {
+    "category": "Baroque church and convent museum",
+    "duration": "60–90 minutes with the museum",
+    "hoursLabel": "Museum daily, 8 AM–noon and 1–5 PM",
+    "hours": "The Intramuros visitor directory lists museum sessions daily from 8 AM to noon and 1 to 5 PM. Arrange any nave visit between services.",
+    "admission": "Budget ₱200 for a regular museum entry or ₱160 for an eligible concession, the rates published in the Intramuros visitor information. Pay for the museum separately from visiting the church.",
+    "visitorUrl": "https://intramuros.gov.ph/sites-museums/",
+    "intro": "Outside, start with the weight of the stone façade; inside, the painted ceiling changes the whole sense of depth. Walk the convent museum separately to see the complex from its quieter, enclosed side.",
+    "tips": [
+      "Allow separate time for the nave and the museum.",
+      "Time lunch around the museum’s mid-day break if you want both sessions."
+    ],
+    "highlights": [
+      "UNESCO-listed Baroque church",
+      "Painted nave ceiling and historic convent cloister"
+    ],
+    "steps": [
+      "Arrive at General Luna and Real, opposite Casa Manila.",
+      "Look at the façade first and use the church door for a quiet nave visit.",
+      "Find the separate museum entrance and follow its signed galleries and cloister route."
+    ],
+    "visitorNotes": "Wear clothing suited to an active church. Follow museum room signs for photography rather than using flash or blocking a service.",
+    "stay": "Choose Intramuros for a slow look at the church and the house museums, or Ermita for a longer walk incorporating Rizal Park.",
+    "faq": [
+      {
+        "question": "How can I see the painted ceiling without interrupting worship?",
+        "answer": "Use the church between services and stand near the side of the available visitor area. Return later if there is a wedding or Mass."
+      },
+      {
+        "question": "Which stop makes sense if the museum is closed for lunch?",
+        "answer": "See the public church frontage and courtyard approaches first, or cross to Casa Manila if it is admitting visitors. Return for the next museum session."
+      }
+    ],
+    "phone": "(02) 8714 6889"
+  },
+  "arroceros-forest-park": {
+    "category": "Urban forest and riverside paths",
+    "duration": "30–60 minutes",
+    "hoursLabel": "Daylight visit via the city park gate",
+    "hours": "Make this a daylight stop and use the operating notice at the Antonio Villegas gate. After heavy rain, start at the staffed entrance and take only open paths.",
+    "admission": "The urban park has free general entry. For a group event or organised shoot, contact the City of Manila instead of relying on ordinary park admission.",
+    "visitorUrl": "https://citycouncilofmanila.com.ph/city_ordinances/ordinance-no-8607-2/",
+    "intro": "The city noise drops as the path turns into the trees. Take the first section slowly and see how the ground cover changes from the edges of the woodland to its shaded centre.",
+    "tips": [
+      "Start on the Lawton side of the Pasig.",
+      "Use shoes with grip after rain and bring water before entering."
+    ],
+    "highlights": [
+      "Dense urban tree canopy",
+      "Marked paths near the south bank of the Pasig"
+    ],
+    "steps": [
+      "Start on Antonio Villegas Street near Lawton.",
+      "Follow a shaded path and stop at the tree labels where present.",
+      "Return to the main gate before walking to the Met or crossing the bridge."
+    ],
+    "visitorNotes": "Keep off wet closed paths, leave plants in place and give birds room.",
+    "stay": "Choose Ermita for a park-and-theatre day or Intramuros for a second heritage walk.",
+    "faq": [
+      {
+        "question": "What can I do on a short visit?",
+        "answer": "Walk one shaded path, pause beneath the canopy and return to the same gate. Save the riverside section for a longer stop."
+      },
+      {
+        "question": "How do I avoid going to the wrong side of the river?",
+        "answer": "Use the forest’s Antonio Villegas address with the site map. Stay on the Lawton side of Quezon Bridge."
+      }
+    ]
+  },
+  "manila-clock-tower-museum": {
+    "category": "Art and city history inside Manila City Hall",
+    "duration": "60–90 minutes including stairs",
+    "hoursLabel": "Plan around the City Hall museum schedule",
+    "hours": "Arrange a visit through Manila’s Department of Tourism, Culture and Arts and use the time it gives you for museum check-in.",
+    "admission": "Regular admission is free. Book ahead through Manila’s tourism and culture department and use its confirmation for the entrance and time.",
+    "visitorUrl": "https://citycouncilofmanila.com.ph/regular-session-xii-57-8-june-2023/",
+    "intro": "Look up at the clock from Padre Burgos before entering City Hall. Once inside, the landings explain how much of the museum is built into a working tower rather than a broad gallery floor.",
+    "tips": [
+      "Plan for a climb of about 200 steps.",
+      "Leave a buffer before any booked show at the nearby Met."
+    ],
+    "highlights": [
+      "City Hall’s clock tower",
+      "Changing exhibitions on compact floors"
+    ],
+    "steps": [
+      "Use the marked pedestrian approach to City Hall and ask for museum check-in.",
+      "Follow the stair route and pause in exhibition areas away from the steps.",
+      "Descend by the staff-directed route and revisit the public exterior."
+    ],
+    "visitorNotes": "Discuss an alternative visit with the city office before bringing anyone who cannot use long stairways.",
+    "stay": "Ermita works well for this visit and the Met. Plan a separate pickup from the City Hall area if you are heading to the bay.",
+    "faq": [
+      {
+        "question": "Where can a member of the group wait without climbing?",
+        "answer": "Agree on a meeting point at the museum check-in or another public place staff identify before the group starts the stairs."
+      },
+      {
+        "question": "What should I check before bringing a class?",
+        "answer": "Ask the city team about group size, staggered admission and time for climbing. Keep the group together between landings."
+      }
+    ]
+  },
+  "bahay-tsinoy": {
+    "category": "Chinese Filipino history museum",
+    "duration": "60–90 minutes",
+    "hoursLabel": "Arrange your visit with the Kaisa Heritage Center",
+    "hours": "Use the Kaisa Heritage Center’s visitor contact before setting a museum day. Ask for the first or last entry time if you are planning another museum immediately after.",
+    "admission": "Ask the museum desk for current general, group and concession admission. Treat Chinatown streets and the museum as separate stops.",
+    "visitorUrl": "https://www.kaisa.org.ph/?page_id=40",
+    "intro": "Choose a theme such as work, migration or family life and carry it through the displays. The objects and reconstructed scenes give the street names and shops in Binondo more context once you cross the river.",
+    "tips": [
+      "Use the corner of Anda and Cabildo for the museum entrance.",
+      "Try the museum before Chinatown if you have time for both."
+    ],
+    "highlights": [
+      "Displays on Chinese Filipino life and trade",
+      "Kaisa Heritage Center in Intramuros"
+    ],
+    "steps": [
+      "Start at the Kaisa Heritage Center corner and ask for the museum route.",
+      "Follow one story through the display rooms, then stop at a case of original objects.",
+      "If you continue into Chinatown, reset the map for Plaza San Lorenzo Ruiz."
+    ],
+    "visitorNotes": "Ask museum staff where groups can gather and which cases allow photography.",
+    "stay": "Intramuros is the better base for a museum-heavy day. Choose Binondo if your evening is centred on a Chinatown food walk.",
+    "faq": [
+      {
+        "question": "Why pair the museum with Binondo?",
+        "answer": "The museum explains migration, work and family history. A separate walk in Binondo lets you connect those stories with a living district."
+      },
+      {
+        "question": "How do I plan a class visit?",
+        "answer": "Give the Kaisa team your group size and age range, and ask for the arrival point and time rather than bringing everyone to the doorway at once."
+      }
+    ],
+    "phone": "(02) 8527 6083"
+  },
+  "destileria-limtuaco-museum": {
+    "category": "Distillery heritage and bottling exhibits",
+    "duration": "45–75 minutes",
+    "hoursLabel": "Tuesday–Sunday, 9 AM–5 PM",
+    "hours": "The Intramuros visitor directory lists Tuesday–Sunday 9 AM–5 PM and Monday closed.",
+    "admission": "Buy a museum ticket at the desk. Ask for the museum-only option if you want the machinery and packaging exhibits without tasting.",
+    "visitorUrl": "https://intramuros.gov.ph/sites-museums/",
+    "intro": "Start with the machinery, then compare bottles and labels to see how the same kind of product was presented at different times. The packaging often tells a different story from the equipment.",
+    "tips": [
+      "Use San Juan de Letran as the drop-off street.",
+      "Budget the tasting separately from the museum stop."
+    ],
+    "highlights": [
+      "Historic distillery equipment",
+      "Bottles, labels and advertising materials"
+    ],
+    "steps": [
+      "Find the museum frontage on Letran Street and ask for the exhibition route.",
+      "Follow the production exhibits, then compare labels in the display cases.",
+      "Choose whether to join a tasting or leave for your next Intramuros stop."
+    ],
+    "visitorNotes": "Follow the museum’s photo rules and ask the desk about age and participation rules for tasting.",
+    "stay": "Stay in Intramuros to combine this with Casa Manila, or use central Manila as a base and arrive for the first museum on your itinerary.",
+    "faq": [
+      {
+        "question": "Is this the distillery’s current factory?",
+        "answer": "Use the Letran address for the museum exhibition. Contact the company separately for an industrial visit."
+      },
+      {
+        "question": "What is good to look at if I am skipping the tasting?",
+        "answer": "Compare the bottles with the equipment that filled and sealed them. Read the labels for how designs and markets changed."
+      }
+    ],
+    "phone": "(02) 8485 9621"
+  },
+  "bahay-nakpil-bautista": {
+    "category": "Heritage house and Katipunan family history",
+    "duration": "45–75 minutes",
+    "hoursLabel": "Saturday, 9:30 AM–4:30 PM",
+    "hours": "The foundation lists Saturday 9:30 AM–4:30 PM for public visits, with holiday closures.",
+    "admission": "₱80 regular admission in the foundation’s visitor information. Group visits and filming arrangements use the foundation’s separate enquiry process.",
+    "visitorUrl": "https://bahaynakpil.org/visit-us/",
+    "intro": "The house opens onto a short side street in Quiapo. Stand back to see the timber upper storey, then look more closely at the staircase and geometric fittings inside.",
+    "tips": [
+      "Plan your Quiapo heritage walk around the Saturday house visit.",
+      "Wear light clothing for rooms without air conditioning."
+    ],
+    "highlights": [
+      "Arcadio Arellano’s 1914 house",
+      "Vienna Secession detail and the Nakpil family story"
+    ],
+    "steps": [
+      "Walk from the Hidalgo side to 432 Ariston Bautista Street.",
+      "Look at the upper windows from the street, then enter by the signed door.",
+      "Look for geometric details upstairs and end with the rooms about the family."
+    ],
+    "visitorNotes": "Allow someone ahead to clear the stairs before moving and arrange large equipment with the foundation in advance.",
+    "stay": "Choose central Manila for a Quiapo and Escolta itinerary. A Binondo base is useful if you want dinner nearby after following the river streets.",
+    "faq": [
+      {
+        "question": "What can I see if I cannot climb upstairs?",
+        "answer": "Call the foundation to ask which ground-level areas you can use. The street view gives a clear look at the upper timber storey from outside."
+      },
+      {
+        "question": "Is it easiest to drive to the door?",
+        "answer": "Use a drop-off agreed with the foundation if necessary. Most visitors can walk the final stretch from the Hidalgo side."
+      }
+    ]
+  },
+  "quiapo-church": {
+    "category": "National shrine and active basilica",
+    "duration": "25–45 minutes outside services",
+    "hoursLabel": "Plan around daily worship and Friday devotions",
+    "hours": "Use the shrine’s service listings for Mass and devotions. Choose a weekday gap for a quieter exterior and plaza visit, or Friday for regular Nazareno activities.",
+    "admission": "Plan public worship or an exterior visit at Plaza Miranda. Donations and arrangements for Mass intentions are handled by the parish.",
+    "visitorUrl": "https://quiapochurch.com.ph/",
+    "intro": "Plaza Miranda is the best place to read the church’s relationship with the market streets. Pause there first, then decide whether to join worship, follow the public queue or continue to a nearby heritage house.",
+    "tips": [
+      "Arrange a rendezvous well away from doorways.",
+      "Plan procession days separately with the shrine’s notices."
+    ],
+    "highlights": [
+      "Nazareno devotion and Plaza Miranda",
+      "Historic basilica at Quiapo’s market crossroads"
+    ],
+    "steps": [
+      "Arrive from the Carriedo side and locate Plaza Miranda.",
+      "Use the square to view the frontage, then check steward directions at the entrance.",
+      "Return to the edge of the plaza and continue toward Hidalgo when the street is clear."
+    ],
+    "visitorNotes": "Keep phones away inside unless the parish has authorised photography. Give devotional queues room.",
+    "stay": "Binondo or central Manila is a practical base for Quiapo and Escolta. During major devotions, plan a pickup outside the crowd-control streets.",
+    "faq": [
+      {
+        "question": "Is Friday a good day to look around at my own pace?",
+        "answer": "Go Friday for the devotional atmosphere. Choose a weekday gap between services to study the building more quietly."
+      },
+      {
+        "question": "What happens if I arrive during a long line?",
+        "answer": "Ask a steward what the line is for. Use the public plaza first rather than joining an unfamiliar queue."
+      }
+    ]
+  },
+  "san-sebastian-basilica": {
+    "category": "Steel Gothic Revival church",
+    "duration": "25–45 minutes",
+    "hoursLabel": "Plan around the parish service schedule",
+    "hours": "Use the parish’s worship programme, with daylight for the façade and steel framing on the public approach. Check at the church before going into areas used for services.",
+    "admission": "The plaza approach is a public exterior stop. Enquire with the parish for a booked tour or photography arrangements.",
+    "visitorUrl": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-san-sebastian/",
+    "intro": "The spires are the first thing you see at Plaza del Carmen. Move away from the centre and the joined metal panels tell you more about why this basilica looks so different from the stone churches nearby.",
+    "tips": [
+      "Use daylight for the steel panels and Gothic details.",
+      "Allow separate time for Quiapo Church if you plan to visit both."
+    ],
+    "highlights": [
+      "Prefabricated metal structure",
+      "Slender spires and interior ribs"
+    ],
+    "steps": [
+      "Arrive at Plaza del Carmen and step back to see both spires.",
+      "Study the panel joins from the public side of the building.",
+      "If the nave is receiving visitors, take a quiet look up at the ribs before returning to the plaza."
+    ],
+    "visitorNotes": "Stay outside conservation barriers. Ask for permission to photograph during any organised interior visit.",
+    "stay": "Choose a central Manila base for a Quiapo heritage circuit. For an early weekend service, use a direct trip to Plaza del Carmen.",
+    "faq": [
+      {
+        "question": "Where is the best first view?",
+        "answer": "The plaza edge gives room for both spires. You can then move closer to study the panels without blocking the entrance."
+      },
+      {
+        "question": "Can I see the steelwork when the interior is closed?",
+        "answer": "Yes, the exterior shows the modular joints and metal profile. Use the plaza and public pavement instead."
+      }
+    ]
+  },
+  "binondo-church": {
+    "category": "Minor basilica and Chinatown landmark",
+    "duration": "20–40 minutes",
+    "hoursLabel": "Visit between parish services",
+    "hours": "Use the basilica’s service notices for Mass and feast days. Plan the plaza into a daylight street walk.",
+    "admission": "See the church from the public plaza. The basilica office handles special parish arrangements.",
+    "visitorUrl": "https://catholink.ph/manila/",
+    "intro": "Start from Plaza San Lorenzo Ruiz, where the stone tower helps orient you before the busy Chinatown streets. After the church, choose Ongpin for food or Escolta for architecture.",
+    "tips": [
+      "Save takeaway food for after the church visit.",
+      "Pick a plaza meeting point away from the delivery traffic."
+    ],
+    "highlights": [
+      "Saint Lorenzo Ruiz shrine",
+      "Stone bell tower at the heart of Binondo"
+    ],
+    "steps": [
+      "Begin at Plaza San Lorenzo Ruiz and see the tower as part of the street scene.",
+      "Use the basilica entrance between services for a quiet look inside.",
+      "Continue to Ongpin or Escolta with a separate walking destination."
+    ],
+    "visitorNotes": "Give the steps to worshippers and keep the footpath clear for people crossing the plaza.",
+    "stay": "Choose Binondo for a morning church visit and Chinatown food stops. Stay in Ermita if the bay is the main part of your stay.",
+    "faq": [
+      {
+        "question": "What should I put into the map if I am booking a ride?",
+        "answer": "Use the basilica’s name with Plaza San Lorenzo Ruiz. Confirm the drop-off at a public approach rather than in the flow of traffic."
+      },
+      {
+        "question": "Can I combine this with Santa Cruz Church?",
+        "answer": "Yes. Treat the two churches as separate plazas and check service times if interiors are important to your walk."
+      }
+    ]
+  },
+  "santa-cruz-church": {
+    "category": "Minor basilica and parish on Plaza Santa Cruz",
+    "duration": "20–40 minutes",
+    "hoursLabel": "Visit between parish services",
+    "hours": "Use parish announcements for Mass and feast schedules. Plaza Santa Cruz is the practical daytime starting point for architecture.",
+    "admission": "The public square is free to visit. Any organised church activity uses parish arrangements.",
+    "visitorUrl": "https://www.ssscongregatio.org/en/news/recent-news/item/3325-our-lady-of-the-pillar-church-elevated-to-minor-basilica-and-inaugurated-as-a-jubilee-church.html",
+    "intro": "The church looks different from the Escolta corner and the middle of the plaza. Try both positions before walking up to the door.",
+    "tips": [
+      "Leave time to look around the plaza before crossing into Escolta.",
+      "Use Our Lady of the Pillar in searches if a generic Santa Cruz result takes you to the district."
+    ],
+    "highlights": [
+      "Plaza frontage and bell tower",
+      "Our Lady of the Pillar devotion"
+    ],
+    "steps": [
+      "Arrive at Plaza Santa Cruz from Carriedo.",
+      "Read the tower and façade from the open side of the square.",
+      "Visit between services, then continue along Escolta to the First United Building."
+    ],
+    "visitorNotes": "Use a public viewpoint and avoid blocking the parish doors or market-side pavement.",
+    "stay": "Binondo is convenient for Santa Cruz and Escolta on foot. Use Ermita if your itinerary also includes Manila Bay and Rizal Park.",
+    "faq": [
+      {
+        "question": "What is useful to compare with Binondo Church?",
+        "answer": "Look at how each tower meets its own plaza, then notice how the streets lead into the two church squares."
+      },
+      {
+        "question": "Which station approach helps for a short visit?",
+        "answer": "Use Carriedo as a public-transport landmark and Plaza Santa Cruz as your final walking destination."
+      }
+    ]
+  },
+  "first-united-building": {
+    "category": "Art Deco landmark and working creative spaces",
+    "duration": "35–75 minutes",
+    "hoursLabel": "Tenant hours vary; HUB Make Lab opens at 10 AM",
+    "hours": "HUB Make Lab lists 10 AM–6 PM Monday–Thursday and 10 AM–7 PM Friday–Sunday. Other tenants and the community museum have separate schedules.",
+    "admission": "The building lists ₱50 for the FUB Community Museum. Ground-floor cafés, shops and events have their own terms.",
+    "visitorUrl": "https://firstunitedbuilding.com/visit/",
+    "intro": "Look above the modern storefronts from Escolta to see the original geometry. Then try the ground-floor spaces to see how a former commercial address now works as a place for shops, studios and community events.",
+    "tips": [
+      "Time the visit for a tenant or event if indoor access is your priority.",
+      "See the estero side from public pavement before heading inside."
+    ],
+    "highlights": [
+      "1928 Art Deco frontage",
+      "Community museum and ground-floor maker shops"
+    ],
+    "steps": [
+      "Start from Plaza Santa Cruz and walk to 413 Escolta.",
+      "Compare the main façade with the side facing the estero.",
+      "Enter the public ground-floor sessions and ask about access to any separate tenant."
+    ],
+    "visitorNotes": "Use public areas and signed shop entrances. Ask management before a larger photoshoot or visiting a private floor.",
+    "stay": "Stay in Binondo for Escolta and Chinatown on the same day. Intramuros works if you plan the river crossing between visits.",
+    "faq": [
+      {
+        "question": "Does the building have a ticket for everyone?",
+        "answer": "The operator identifies a separate community museum charge. Use the public shop entrance if your visit is for a café or store."
+      },
+      {
+        "question": "Where should I start if I have only 20 minutes?",
+        "answer": "Spend the first few minutes across Escolta on the frontage, then choose either the ground floor or a quick walk toward Plaza Santa Cruz."
+      }
+    ]
+  },
+  "ermita-church": {
+    "category": "Archdiocesan shrine and active parish",
+    "duration": "20–35 minutes",
+    "hoursLabel": "Use the parish service schedule",
+    "hours": "Use the parish office’s schedule for worship. For a photography and architecture stop, make the public frontage your first destination.",
+    "admission": "See the exterior from the public pavement. For group devotional visits or photography inside, arrange access with the parish.",
+    "visitorUrl": "https://catholink.ph/manila/",
+    "intro": "From A. Flores, look up at the way the taller façade sits among the shorter street frontages. The dedication to Our Lady of Guidance provides the context for a short devotional stop.",
+    "tips": [
+      "Plan an exterior-first visit and allow services to finish.",
+      "Use a separate pin for your Baywalk entrance after leaving the church."
+    ],
+    "highlights": [
+      "Nuestra Señora de Guía shrine",
+      "Vertical frontage in Ermita’s close-set streets"
+    ],
+    "steps": [
+      "Find the A. Flores approach near M. H. del Pilar.",
+      "Take in the church from a public pedestrian position.",
+      "Ask where visitors may stand inside or continue west toward a marked crossing for Roxas Boulevard."
+    ],
+    "visitorNotes": "Cross only at a clear pedestrian route. Put cameras away during worship.",
+    "stay": "Base yourself in Ermita if you want this shrine, the National Library and Roxas Boulevard in one visit. Choose a location convenient for the evening ride back.",
+    "faq": [
+      {
+        "question": "Which church name is most precise in a map?",
+        "answer": "Use Nuestra Señora de Guía, Ermita, with A. Flores as the location. That avoids results for the whole district."
+      },
+      {
+        "question": "Can I see this church before a sunset visit?",
+        "answer": "Yes. Allow travel and crossing time to your chosen Roxas Boulevard stop rather than treating the shrine entrance as the waterfront pin."
+      }
+    ]
+  },
+  "san-vicente-de-paul-church": {
+    "category": "Vincentian parish beside Adamson University",
+    "duration": "20–35 minutes",
+    "hoursLabel": "Plan the interior around parish services",
+    "hours": "Use the parish directory and published notices for services. Start with the San Marcelino frontage if your visit is during the school day.",
+    "admission": "Use the public street approach for an exterior visit. The parish handles worship and group visits separately from campus security.",
+    "visitorUrl": "https://catholink.ph/manila/",
+    "intro": "The twin towers and central arch are easy to pick out from the San Marcelino frontage, especially if you stand back from the doors. Students and parish visitors share the street, so leave room as you look up.",
+    "tips": [
+      "Visit outside the school arrival or dismissal rush for more pavement space.",
+      "Choose the church’s entrance rather than a general campus pin."
+    ],
+    "highlights": [
+      "Twin-tower composition on San Marcelino",
+      "Vincentian heritage and neighbouring campus blocks"
+    ],
+    "steps": [
+      "Use the signed parish frontage on San Marcelino.",
+      "Study the central arch and paired towers from the public pavement.",
+      "Continue to Paco Park separately, using marked street crossings."
+    ],
+    "visitorNotes": "Keep clear of school gates and follow parish signs for visitors and photographers.",
+    "stay": "Paco or inland Ermita makes a practical base for the church and Paco Park. Use a ride to Baywalk if you prefer a shorter street walk.",
+    "faq": [
+      {
+        "question": "What is the easiest feature to locate from the street?",
+        "answer": "Use the wide central arch between the towers to identify the church. School doors are a separate destination."
+      },
+      {
+        "question": "Is there time for a second stop nearby?",
+        "answer": "Choose Paco Park and check its gate hours. Visit the church first if its service schedule gives you a quiet gap."
+      }
+    ]
+  },
+  "mabini-shrine": {
+    "category": "National shrine and relocated historic house",
+    "duration": "30–60 minutes",
+    "hoursLabel": "Plan for shrine hours and PUP campus entry",
+    "hours": "Use the shrine visitor contact and PUP’s campus entry arrangements before choosing an arrival time, especially for a group or a non-teaching day.",
+    "admission": "Ask for the shrine’s admissions arrangements when agreeing your campus visit. Carry the identification visitor security requires.",
+    "visitorUrl": "https://www.pup.edu.ph/news/?go=pR5yq9oGfqU%3D",
+    "intro": "Notice the modest scale of the house against the campus before looking at the exhibits. Mabini lived there while studying law and again on his return from exile. The house itself moved several times before the Santa Mesa campus became its permanent home in 2010.",
+    "tips": [
+      "Allow time for campus security before your museum visit.",
+      "Say PUP Main Campus, Santa Mesa, when booking transport."
+    ],
+    "highlights": [
+      "Raised wooden house with a steep roof",
+      "Mabini’s Manila years and the house’s relocation"
+    ],
+    "steps": [
+      "Go to the PUP Main Campus in Santa Mesa and state your destination at security.",
+      "Walk to the shrine by the route the guard gives you.",
+      "See the exterior proportions before reading the displays inside."
+    ],
+    "visitorNotes": "Bring the ID specified by PUP and use the public campus route. Arrange class or filming visits ahead.",
+    "stay": "Stay in central Manila if you are combining the shrine with several districts. Use a direct trip to Santa Mesa for the campus segment.",
+    "faq": [
+      {
+        "question": "Is the house still on its original Nagtahan site?",
+        "answer": "No. It now stands on the PUP campus. Use the historical marker to follow the earlier locations."
+      },
+      {
+        "question": "How can a teacher prepare the group before arrival?",
+        "answer": "Assign one student group to look at the house itself and another to trace its moves. Check in at the university before gathering at the shrine."
+      }
+    ]
+  },
+  "museo-el-deposito": {
+    "category": "Waterworks museum and historic reservoir",
+    "duration": "60–90 minutes including a signed underground visit",
+    "hoursLabel": "Use the NHCP museum’s visitor programme",
+    "hours": "Check the NHCP museum’s visitor calendar before travel. The surface galleries and the underground reservoir have separate access arrangements.",
+    "admission": "General museum admission is free. Use the museum desk or the NHCP contact for separate arrangements for the underground reservoir.",
+    "visitorUrl": "https://philhistoricsites.nhcp.gov.ph/registry_database/el-deposito/",
+    "intro": "Read the galleries from storage to distribution. That way, if your visit includes the reservoir, the expanse of the underground vaults makes sense as part of a city system.",
+    "tips": [
+      "Book or check underground access before making it the focus.",
+      "Bring shoes suitable for steps and uneven surfaces."
+    ],
+    "highlights": [
+      "Carriedo waterworks and historic reservoir",
+      "Galleries that explain water supply in Manila"
+    ],
+    "steps": [
+      "Enter the Pinaglabanan precinct at the El Deposito museum approach.",
+      "Read the water-storage and distribution exhibits first.",
+      "Join the authorised underground route or end at the galleries if your group prefers step-free planning."
+    ],
+    "visitorNotes": "Use the guided or signed route below ground. Ask staff where visitors who skip the climb can regroup.",
+    "stay": "Use a San Juan base for local museums or central Manila if Pinaglabanan is one stop among several. Allow a separate ride to Baywalk.",
+    "faq": [
+      {
+        "question": "How do I explain the reservoir to children?",
+        "answer": "Start with the question of where drinking water was held and how it got to a street tap. Use the model before entering the vaults."
+      },
+      {
+        "question": "Can a short museum visit work without going underground?",
+        "answer": "Yes. Follow the gallery sequence from water collection through storage and distribution."
+      }
+    ]
+  },
+  "yuchengco-museum": {
+    "category": "Art and design museum at RCBC Plaza",
+    "duration": "60–90 minutes",
+    "hoursLabel": "Monday–Saturday, 10 AM–6 PM",
+    "hours": "The museum lists Monday–Saturday 10 AM–6 PM, closed Sundays and holidays.",
+    "admission": "₱200 adult admission and ₱100 for eligible students, seniors and persons with disabilities. YGC employees with ID enter free. Bring relevant identification.",
+    "visitorUrl": "https://yuchengcomuseum.org/visit/visitor-information/",
+    "intro": "Step out of Ayala Avenue traffic into the RCBC Plaza courtyard and look for the glass museum doors. Choose a gallery or exhibition before the visit so an afternoon in Makati has a clear focus.",
+    "tips": [
+      "Ask for the courtyard museum door at a general RCBC or office drop-off.",
+      "Check temporary exhibition dates before arranging the visit."
+    ],
+    "highlights": [
+      "RCBC Plaza courtyard setting",
+      "Art, design and changing exhibitions"
+    ],
+    "steps": [
+      "Use the Ayala and Gil Puyat corner as your city landmark.",
+      "Walk into the courtyard to the signed museum entrance.",
+      "Choose the gallery or installation you want first, then leave time for a second exhibition."
+    ],
+    "visitorNotes": "The museum lists wheelchair access to its public galleries and second-floor restrooms. Use the elevators for the upper floor and follow each exhibition’s rules for photography.",
+    "stay": "Stay near the Ayala or Gil Puyat corridor for easy access to RCBC Plaza. Greenbelt is convenient when pairing this with Ayala Museum.",
+    "faq": [
+      {
+        "question": "Does the museum validate parking?",
+        "answer": "Check the official visitor page for the current RCBC Plaza parking and valet arrangements. Building parking is separate from museum admission."
+      },
+      {
+        "question": "How should I split a short Makati art day?",
+        "answer": "Choose one exhibition here and one at Ayala Museum. Allow for travel between RCBC Plaza and Greenbelt."
+      }
+    ]
+  },
+  "baclaran-church": {
+    "category": "National shrine and Redemptorist church",
+    "duration": "30–60 minutes outside a full devotion",
+    "hoursLabel": "Daily worship; Wednesday novena",
+    "hours": "Use the shrine’s Mass and devotion calendar. Wednesday has its own novena schedule, so check it before setting your arrival time.",
+    "admission": "Use the public shrine approach for worship and the exterior. The shrine office handles organised activities and donations.",
+    "visitorUrl": "https://www.baclaranchurch.org/",
+    "intro": "Stand at the edge of the forecourt before heading into the church. The wide approach and strong vertical lines show how the building handles a different scale of devotion from a small neighbourhood parish.",
+    "tips": [
+      "Go on Wednesday for the novena; choose another weekday for a slower architectural stop.",
+      "Use a separate, clear pickup point when market streets are busy."
+    ],
+    "highlights": [
+      "Large forecourt and vertical façade",
+      "Wednesday devotion to Our Mother of Perpetual Help"
+    ],
+    "steps": [
+      "Arrive on Redemptorist Road and locate the shrine approach.",
+      "Pause off to the side of the forecourt to read the frontage.",
+      "Follow steward instructions for worship, then walk back past the market to your pickup point."
+    ],
+    "visitorNotes": "Keep devotional queues and the main aisle clear. Use quiet public spaces for photos.",
+    "stay": "Choose Pasay or Parañaque for a Baclaran morning. If staying in Ermita for Baywalk, build in a separate road leg south.",
+    "faq": [
+      {
+        "question": "Do visitors have to join a novena to see the exterior?",
+        "answer": "No. Use the public approach at a time that leaves room for worshippers. If the forecourt is busy, start from the side."
+      },
+      {
+        "question": "Where is a practical place to end the visit with a group?",
+        "answer": "Choose an agreed pickup outside the busiest market approaches. Share the actual meeting point once you are in a clear public area."
+      }
+    ]
+  },
+  "ayala-museum": {
+    "category": "Philippine art and history museum",
+    "duration": "90 minutes to 2 hours",
+    "hoursLabel": "Use the museum’s timed admission calendar",
+    "hours": "Choose an available session in the museum’s booking calendar. Check exhibition and holiday notices before choosing a gallery for your visit.",
+    "admission": "Select your visitor category, session and any special exhibit in the Ayala Foundation booking flow. Use the displayed ticket total before paying.",
+    "visitorUrl": "https://events.ayalamuseum.org/events",
+    "intro": "Give yourself a clear starting point in Greenbelt: either the story told by the historical dioramas or the close observation offered by the object galleries. Two well-chosen rooms often make a better visit than racing all the floors.",
+    "tips": [
+      "Pick two galleries before booking.",
+      "Reserve any event or special exhibition as a separate activity."
+    ],
+    "highlights": [
+      "Diorama Experience of Philippine History",
+      "Crossroads of Civilizations gallery"
+    ],
+    "steps": [
+      "Enter from the museum frontage at De La Rosa and Makati Avenue.",
+      "Begin with a gallery that suits the group’s interest and follow its sequence.",
+      "Use your remaining time to compare an object gallery with the dioramas."
+    ],
+    "visitorNotes": "Check the museum’s room rules for bags and cameras. Step out of the view of other visitors when stopping at a case.",
+    "stay": "Stay near Greenbelt for an easy return after a timed session. If combining with Yuchengco, allow a separate trip north to RCBC Plaza.",
+    "faq": [
+      {
+        "question": "How do I avoid missing the dioramas?",
+        "answer": "Select a slot with access to the galleries you plan to see. Begin with the diorama floor if those scenes are your priority."
+      },
+      {
+        "question": "Can we choose different galleries and meet later?",
+        "answer": "Agree on a lobby meeting point before entering and make sure everyone knows the admission window."
+      }
+    ]
+  },
+  "star-city": {
+    "category": "Indoor and outdoor amusement park",
+    "duration": "3–5 hours",
+    "hoursLabel": "Use the park’s date-specific calendar",
+    "hours": "Check Star City’s calendar for the day you want and whether the park will open. Attractions use individual operating rules and weather restrictions.",
+    "admission": "Compare the operator’s base Star Pass with Star Pass plus Snow World. Check individual ride restrictions before buying passes for children.",
+    "visitorUrl": "https://starcity.com.ph/page/faqs",
+    "intro": "Start by deciding which ride everyone wants most. Then pick an indoor alternative so a queue or an outdoor closure does not take over the whole visit.",
+    "tips": [
+      "Measure younger riders before selecting a pass.",
+      "Agree on a place and time to reunite if you split into ride groups."
+    ],
+    "highlights": [
+      "Indoor family attractions",
+      "Outdoor rides and a separately priced Snow World option"
+    ],
+    "steps": [
+      "Arrive at the Star City entrance in the CCP Complex and read ticket terms at the gate.",
+      "Choose a first ride and use the signs to check height and riding conditions.",
+      "Build a break into the indoor part of the visit and meet at the agreed place before leaving."
+    ],
+    "visitorNotes": "Follow operator restrictions about height and loose items. Use signed waiting areas rather than standing at ride entries.",
+    "stay": "Pasay is the simplest base for a longer Star City visit. Compare access to the CCP Complex and have a clear evening pickup point.",
+    "faq": [
+      {
+        "question": "Which choices are useful when some visitors will skip rides?",
+        "answer": "Check whether a companion pass is offered in the current programme. Decide where to regroup inside and compare options before buying."
+      },
+      {
+        "question": "Should we schedule Snow World before outdoor rides?",
+        "answer": "Give it a fixed slot if it is the reason for the trip. Otherwise start with an outdoor ride and keep the indoor area as your alternative."
+      }
+    ]
+  },
+  "manila-zoo": {
+    "category": "Zoological and botanical garden",
+    "duration": "2–3 hours",
+    "hoursLabel": "Monday from 11 AM; Tuesday–Sunday from 9 AM",
+    "hours": "The zoo lists Monday 11 AM–8 PM and Tuesday–Sunday 9 AM–8 PM. Use its booking page for holiday and date-specific options.",
+    "admission": "₱150 for Manila residents and ₱300 for non-residents aged three or older. Student, senior and disability prices are listed separately. Bring proof for the rate you book.",
+    "visitorUrl": "https://www.manilazoo.ph/faq",
+    "intro": "Use the current site map to pick two or three enclosures before starting the walk. The mix of planting and shade gives you places to slow down between busier exhibits.",
+    "tips": [
+      "Book under the correct residency or concession category.",
+      "Plan a meal before or after the visit; outside food and drinks are barred."
+    ],
+    "highlights": [
+      "Animal exhibits and botanical planting",
+      "Family visitor paths through Malate’s zoo grounds"
+    ],
+    "steps": [
+      "Enter at Adriatico near Quirino and find the current zoo map.",
+      "Visit a small group of priority enclosures before doubling back.",
+      "Use a shaded break, then return to the signed exit when the group is ready."
+    ],
+    "visitorNotes": "Stay behind marked barriers and keep food away from animals. Follow the zoo’s rules on pets and brought-in items.",
+    "stay": "Malate is practical for the zoo and a separate Baywalk stop on the same day. Choose a base with a straightforward ride to Adriatico.",
+    "faq": [
+      {
+        "question": "How much time should families leave at the gate?",
+        "answer": "Allow for ticket and ID checks before promising a timed second stop. Keep each visitor’s ticket accessible."
+      },
+      {
+        "question": "What is a workable first route with younger children?",
+        "answer": "Pick a few exhibits close together on the current map. Pause in shade before deciding whether to add a second part of the grounds."
+      }
+    ]
+  },
+  "santa-ana-church": {
+    "category": "Franciscan heritage church and national shrine",
+    "duration": "25–45 minutes",
+    "hoursLabel": "Plan around parish services",
+    "hours": "Use the parish’s service and feast-day announcements. Begin at the Pedro Gil frontage for a daytime look at the church and its patio.",
+    "admission": "The public street approach gives a free exterior stop. Ask the parish separately about historic rooms, organised visits or equipment.",
+    "visitorUrl": "https://catholink.ph/manila/",
+    "intro": "The patio gives you enough space to see the church before entering. Compare the stone façade with the adjoining parts of the complex and notice how the approach fits into the older Santa Ana street pattern.",
+    "tips": [
+      "Begin at Pedro Gil and New Panaderos.",
+      "Ask at the parish before planning access to a historic room."
+    ],
+    "highlights": [
+      "Franciscan heritage and the 1720 church cornerstone",
+      "Stone façade, patio and shrine devotion"
+    ],
+    "steps": [
+      "Find the church on Pedro Gil near New Panaderos.",
+      "Walk the public patio edge for a clear view of the main frontage.",
+      "Use the worship entrance only in a quiet gap, or return to the public street for your next stop."
+    ],
+    "visitorNotes": "Leave the centre approach free and ask about interior photographs. Pay attention to signs for private areas.",
+    "stay": "Stay in central Manila for a wider heritage itinerary and ride to Santa Ana. An Ermita base also suits a separate evening on the bay.",
+    "faq": [
+      {
+        "question": "Where should we start if arriving during a service?",
+        "answer": "See the stonework from the patio edge and use that as your meeting point. Return to the church entrance after the service if there is time."
+      },
+      {
+        "question": "Is this the Santa Ana church in Pampanga?",
+        "answer": "Use Our Lady of the Abandoned, Pedro Gil, Santa Ana, Manila. There are other historic churches with the Santa Ana name."
+      }
+    ]
+  },
+  "manila-american-cemetery": {
+    "category": "World War II cemetery and memorial",
+    "duration": "60–90 minutes",
+    "hoursLabel": "Daily, 9 AM–5 PM",
+    "hours": "Open daily 9 AM–5 PM. Last admission is 4:45 PM. Closed 25 December and 1 January.",
+    "admission": "Free admission. The American Battle Monuments Commission says regular visitors do not need to book in advance.",
+    "visitorUrl": "https://www.abmc.gov/plan/plan-your-visit-to-manila-american-cemetery/",
+    "intro": "Start at the visitor building if you came to find a name. The memorial, campaign maps and grave rows each communicate a different part of the Pacific war and are worth looking at separately.",
+    "tips": [
+      "Carry the full name and service details for a grave search.",
+      "Allow extra time to walk back from the grave rows to the gate."
+    ],
+    "highlights": [
+      "Tablets of the Missing and campaign maps",
+      "Chapel and ordered rows of grave markers"
+    ],
+    "steps": [
+      "Arrive via the McKinley Road entrance and orient at the visitor building.",
+      "Read the memorial and look for any name or unit you came to see.",
+      "Follow public paths around the grave rows and return well before closing."
+    ],
+    "visitorNotes": "Treat the grounds as a place of remembrance. Give private ceremonies and visitors paying respects room.",
+    "stay": "Stay in BGC or elsewhere in Taguig if this is an early priority. Plan a separate cross-city ride from an Ermita or Baywalk stay.",
+    "faq": [
+      {
+        "question": "Does free admission require a ticket reservation?",
+        "answer": "No advance booking is required for ordinary admission. Use the ABMC contact for a group ceremony or special arrangements."
+      },
+      {
+        "question": "What if the name is hard to find?",
+        "answer": "Ask the visitor team for the grave or memorial reference. Bring the full spelling and date or unit if you have it."
+      }
+    ]
+  },
+  "national-library": {
+    "category": "National library, reading rooms and permanent gallery",
+    "duration": "45–75 minutes for the gallery; research takes longer",
+    "hoursLabel": "Monday–Thursday, 7 AM–6 PM",
+    "hours": "The service-hours page lists the reading room and gallery from 7 AM to 6 PM Monday to Thursday. Check the current notice for holidays and suspended services.",
+    "admission": "Access to the reading room begins with the library’s registration process. Bring a valid ID to the ground-floor desk and ask there for the Permanent Gallery if you are visiting without a research appointment.",
+    "visitorUrl": "https://web.nlp.gov.ph/service-hours/",
+    "intro": "Decide at the Kalaw entrance whether you want the Permanent Gallery or a reading-room visit. The first makes a short heritage stop; the second benefits from arriving with titles or call numbers.",
+    "tips": [
+      "Bring valid identification if using the research rooms.",
+      "Send rare-collection requests before making the journey for one item."
+    ],
+    "highlights": [
+      "Permanent Gallery of historical documents",
+      "Reading rooms and National Library frontage"
+    ],
+    "steps": [
+      "Enter on T. M. Kalaw and ask for the gallery or reader registration.",
+      "Spend time with captions in the gallery, or register before moving to the reading floor.",
+      "Return material at the reading-room counter and exit by Kalaw for Rizal Park or Ermita."
+    ],
+    "visitorNotes": "Follow the room’s rules for food, drinks and copying. Use the reading areas quietly and ask staff before photographing documents.",
+    "stay": "Stay in Ermita for reading-room mornings and other museum visits near Kalaw. The waterfront can be a separate evening stop.",
+    "faq": [
+      {
+        "question": "What should I bring for a reading-room visit?",
+        "answer": "Bring valid ID for registration and a list of titles, authors or call numbers. Ask the desk how to request the materials you want."
+      },
+      {
+        "question": "Can I spend only half an hour at the library?",
+        "answer": "A short Permanent Gallery visit works better than starting a new research request. Ask the entrance desk for gallery directions."
+      }
+    ],
+    "phone": "(02) 5314 2100"
+  },
+  "espiritu-santo-shrine": {
+    "category": "Archdiocesan shrine and neighbourhood parish",
+    "duration": "20–35 minutes",
+    "hoursLabel": "Use the parish’s worship and novena schedule",
+    "hours": "Check the archdiocesan listing and parish notices. Choose a daylight gap between services for the frontage and an unhurried look inside.",
+    "admission": "See the church from the public pavement. The parish handles special devotional visits and group arrangements.",
+    "visitorUrl": "https://www.rcam.org/our-parishes/vicariate-of-espiritu-santo/",
+    "intro": "From the Tayuman side, the elevated rail and the church façade share the view. Step to a quieter pavement position and notice how the shrine fits into the working streets around Rizal Avenue.",
+    "tips": [
+      "Use street number 1912 when giving directions.",
+      "Plan a different stop for the church on Plaza Santa Cruz."
+    ],
+    "highlights": [
+      "Shrine on the Tayuman stretch of Rizal Avenue",
+      "Church approach framed by elevated transport and neighbourhood streets"
+    ],
+    "steps": [
+      "Approach from Tayuman using a signed pedestrian crossing.",
+      "See the façade and railway setting from public pavement.",
+      "Use a gap in worship for a quiet visit, then return to Tayuman or travel south toward Escolta."
+    ],
+    "visitorNotes": "Keep worship areas clear and avoid waiting directly in front of the doors during services.",
+    "stay": "Binondo or central Manila is a practical base if you plan more than one Santa Cruz parish. Use the train corridor or a separate ride for the Tayuman stop.",
+    "faq": [
+      {
+        "question": "How can I combine this with Escolta?",
+        "answer": "Visit Espiritu Santo first, then take a separate leg south toward Plaza Santa Cruz and Escolta. The two church pins cover different streets."
+      },
+      {
+        "question": "What should I ask if I am coming for a novena?",
+        "answer": "Confirm the service time and any special arrangements with the parish. Use the Tayuman approach and leave time for walking from the station."
+      }
+    ]
+  }
+}
