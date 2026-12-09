@@ -15,10 +15,6 @@
       {
         "heading": "Book the visit you want",
         "copy": "The theater lists public and private tours separately from performances. Pick your format before heading to Padre Burgos Avenue. The public tour instructions say reservations are limited and use one email per person."
-      },
-      {
-        "heading": "Look at the street-facing façade",
-        "copy": "From the public approach, look for the vertical panels and lettering above the entrance. For photographs, find a position on the pavement away from the Lawton traffic lanes."
       }
     ],
     "faq": [
@@ -66,16 +62,7 @@
     },
     "description": "Visit the stone church and adjoining convent museum on General Luna Street, and plan around worship and separate museum admission.",
     "title": "San Agustin Church and Museum Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Give the nave and cloister separate time",
-        "copy": "Start at the stone façade at General Luna and Real. Looking inside the active church depends on services. Use the museum entrance for the cloisters and exhibits rather than following people filing into Mass."
-      },
-      {
-        "heading": "Read one interior detail slowly",
-        "copy": "If the nave is open to visitors, give your eyes time to adjust and look up at the painted ceiling. In the convent museum, walk the galleries at their own pace and follow the room signs for photography."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "Where do I start if I want the museum?",
@@ -121,16 +108,7 @@
     },
     "description": "Find the gate to Manila’s Pasig-side urban forest near Lawton and plan a quiet, shaded walk.",
     "title": "Arroceros Forest Park Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Use the Lawton side of the Pasig",
-        "copy": "On Antonio Villegas Street near the southern end of Quezon Bridge, the paths run within the wooded park. Choose the forest-park map result to avoid being routed to the opposite bank."
-      },
-      {
-        "heading": "Slow down under the canopy",
-        "copy": "Look for differences in leaf shapes and the way light reaches the understory. The CIIT tree-tag project describes the park as secondary growth with a mix of tree varieties. Give bird calls a minute before walking on."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "Which river bank has the park gate?",
@@ -180,10 +158,6 @@
       {
         "heading": "Treat the tower as a booked visit",
         "copy": "City Council identifies the museum inside Manila City Hall and describes a climb of about 200 steps. Check current bookings with the Department of Tourism, Culture and Arts of Manila before setting out."
-      },
-      {
-        "heading": "Use the exhibits to place the tower in the city",
-        "copy": "The city describes rotating art and interpretation of the Battle of Manila. Leave a gap in your schedule after the tower so you can descend at your own pace."
       }
     ],
     "faq": [
@@ -231,16 +205,7 @@
     },
     "description": "Explore Chinese Filipino history at the Kaisa Heritage Center and find the museum entrance at Anda and Cabildo.",
     "title": "Bahay Tsinoy Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Start at the Anda and Cabildo corner",
-        "copy": "Look for the Kaisa Heritage Center in Intramuros. The museum uses objects and scenes to connect migration, commerce and everyday life across generations."
-      },
-      {
-        "heading": "Take one idea across the river",
-        "copy": "Pick a theme such as trade or language in the galleries, then look for how it plays out in present-day Binondo. The museum and Chinatown are distinct stops on opposite sides of the Pasig."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "Where should I tell a driver to stop?",
@@ -287,10 +252,6 @@
     "description": "Visit the distillery museum on Letran Street to see bottling and spirits history, and check admission and tasting separately.",
     "title": "Destileria Limtuaco Museum Visitor Guide | Baywalk Manila",
     "sections": [
-      {
-        "heading": "Find the museum on Letran Street",
-        "copy": "Use the Intramuros museum name and Letran Street when asking for directions. Inside, look for production equipment and older product labels to follow how spirits were made and sold."
-      },
       {
         "heading": "Decide before paying for any tasting",
         "copy": "The city’s museum directory lists the museum separately from public Intramuros sites. Ask the desk about the admission options and any current tasting conditions."
@@ -341,16 +302,7 @@
     },
     "description": "Find the Quiapo heritage house, plan for Saturday public admission and check the street approach and stairs.",
     "title": "Bahay Nakpil-Bautista Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Take the Quiapo side street",
-        "copy": "From the main Quiapo streets head to 432 Ariston Bautista, formerly Barbosa. The museum describes the approach from F. R. Hidalgo as one-way with a dead end at Escaldo, so a walking approach can be simpler."
-      },
-      {
-        "heading": "Leave time to look at the rooms",
-        "copy": "This is an old house, with rooms that retain the scale of a home. Compare the openings and divisions between rooms while following the displays about the family and the Katipunan."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "When can I visit on a regular week?",
@@ -396,16 +348,7 @@
     },
     "description": "Plan a visit to the Jesus Nazareno shrine at Plaza Miranda around worship, Friday devotions and the market streets.",
     "title": "Quiapo Church Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Arrive at Plaza Miranda",
-        "copy": "Look for the shrine fronting the square. For a quiet architecture visit use the shrine’s schedule to find a gap. Friday devotions create a very different visit from an ordinary midweek stop."
-      },
-      {
-        "heading": "Leave the camera put away inside",
-        "copy": "Follow the shrine’s photography restrictions and leave the aisles and devotional queues clear. The square gives you room to study the façade without interrupting worship."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "Which map result matches the shrine?",
@@ -418,14 +361,6 @@
       {
         "question": "What makes Friday different?",
         "answer": "The Friday devotion draws worshippers through the day. Go then for the devotion, or use a gap on another weekday for a quieter architectural visit."
-      },
-      {
-        "question": "Where can my group regroup?",
-        "answer": "Pick a landmark in Plaza Miranda away from the church doors before you enter so you can reunite without blocking people."
-      },
-      {
-        "question": "What should I do during the January feast?",
-        "answer": "Use the shrine’s event advisories before choosing a drop-off. Allow for street closures and consider walking the final stretch from an open route."
       },
       {
         "question": "Can I visit a heritage house afterward?",
@@ -451,16 +386,7 @@
     },
     "description": "See Quiapo’s steel basilica at Plaza del Carmen and plan a respectful architecture visit around parish services.",
     "title": "San Sebastian Basilica Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Read the structure from outside",
-        "copy": "Begin at Plaza del Carmen and study the pointed towers and panels. The Philippine historical registry identifies the church on Pasaje del Carmen as a National Historical Landmark."
-      },
-      {
-        "heading": "Look for the steel construction",
-        "copy": "If the church is admitting visitors between services, compare the interior ribs with the façade. The construction is easier to understand if you take in the frame and the details separately."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "What name should I enter in a map app?",
@@ -506,16 +432,7 @@
     },
     "description": "Find the San Lorenzo Ruiz basilica on the plaza and plan a Binondo heritage and worship stop independently of a food walk.",
     "title": "Binondo Church Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Start with the plaza-facing church",
-        "copy": "Ask for the Minor Basilica and National Shrine of Saint Lorenzo Ruiz at the plaza of the same name. The church is a good orientation point before following the narrower Chinatown streets."
-      },
-      {
-        "heading": "Use the frontage as a meeting point",
-        "copy": "Study the stone façade and tower from a public position with a clear sightline. Arrange to meet away from the doors if your group is splitting up for food or shopping."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "Is the San Lorenzo Ruiz basilica a different attraction?",
@@ -561,28 +478,11 @@
     },
     "description": "Find the Our Lady of the Pillar basilica near the Escolta end of Santa Cruz and plan around parish worship.",
     "title": "Santa Cruz Church Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Identify the Our Lady of the Pillar church",
-        "copy": "The Blessed Sacrament congregation announced the church’s elevation to minor basilica in 2025. Look for the Santa Cruz plaza frontage and use the formal name if your map shows several Santa Cruz places."
-      },
-      {
-        "heading": "Give the plaza a few minutes",
-        "copy": "Walk around the public perimeter to see how the church meets the street. Inside, keep clear of devotional areas and follow the parish notices."
-      }
-    ],
+    "sections": [],
     "faq": [
-      {
-        "question": "Which Santa Cruz Church do I want?",
-        "answer": "Select the Our Lady of the Pillar church at Plaza Santa Cruz in Manila. Santa Cruz can also refer to an entire district or to places outside Manila."
-      },
       {
         "question": "What happened to the church’s name?",
         "answer": "The congregation announced minor-basilica status in 2025. Older signs and listings may still call it Santa Cruz Church or the Archdiocesan Shrine of the Blessed Sacrament."
-      },
-      {
-        "question": "Where can I start a short walk along Escolta?",
-        "answer": "Use the plaza as a starting point and set First United Building as the next map stop."
       },
       {
         "question": "Can I visit on the way to a service at Quiapo?",
@@ -617,10 +517,6 @@
     "description": "Find Escolta’s Art Deco First United Building and confirm ground-floor visitor access or a booked event.",
     "title": "First United Building Visitor Guide | Baywalk Manila",
     "sections": [
-      {
-        "heading": "Look up before going inside",
-        "copy": "The operator dates this Art Deco building to 1928. From a safe pavement position, look up at the lines and relief on the frontage instead of stopping in traffic for a wide photograph."
-      },
       {
         "heading": "Check what is open on the day",
         "copy": "The building has working tenants and hires spaces for events and shoots. Use the operator’s visit information for public areas and contact the individual host if you are coming for a market, exhibit or session."
@@ -671,25 +567,8 @@
     },
     "description": "Plan a visit to the Nuestra Señora de Guia shrine on M. H. del Pilar Street and choose a separate waterfront stop.",
     "title": "Ermita Church Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Use the parish name as well as the district",
-        "copy": "Look for the Archdiocesan Shrine of Nuestra Señora de Guia on M. H. del Pilar Street. Ermita appears in many map results, so include the dedication when asking a driver."
-      },
-      {
-        "heading": "Time the visit around worship",
-        "copy": "Ask the parish for a current service or feast schedule before making a special trip for the devotion. For a brief architecture stop, start with the exterior from the public pavement."
-      }
-    ],
+    "sections": [],
     "faq": [
-      {
-        "question": "What is the right drop-off name?",
-        "answer": "Give your driver Nuestra Señora de Guia or Ermita Church on M. H. del Pilar Street, with Manila in the destination."
-      },
-      {
-        "question": "Can I see the shrine image on a short visit?",
-        "answer": "Ask a parish attendant which area is open to visitors and avoid entering the sanctuary or interrupting a service."
-      },
       {
         "question": "Can this replace a visit to Manila Cathedral?",
         "answer": "Choose this church for the Ermita parish and devotion. Manila Cathedral is a different church in Intramuros with its own doors and services."
@@ -725,21 +604,8 @@
     },
     "description": "Find the San Vicente de Paul parish on San Marcelino Street and plan a short visit near Adamson University.",
     "title": "San Vicente de Paul Church Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Use the San Marcelino frontage",
-        "copy": "The parish serves this part of Ermita on San Marcelino Street. Ask for San Vicente de Paul Church rather than Adamson University if you are going for worship or a parish visit."
-      },
-      {
-        "heading": "Pause at the street entrance",
-        "copy": "Study the front of the church from the public approach. If you arrive during a school rush or service, stay clear of the doors and ask parish staff where visitors should wait."
-      }
-    ],
+    "sections": [],
     "faq": [
-      {
-        "question": "Which entrance should a driver use?",
-        "answer": "Use the San Marcelino Street church frontage as your destination and look for parish signage on arrival."
-      },
       {
         "question": "Can I enter through Adamson University?",
         "answer": "Use the church approach and ask the parish about access. Campus entry follows the university’s own checks."
@@ -780,28 +646,11 @@
     },
     "description": "Visit the Mabini heritage house on PUP’s Santa Mesa campus and check campus entry before travelling.",
     "title": "Apolinario Mabini Shrine Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Go to PUP in Santa Mesa",
-        "copy": "PUP announced the shrine’s reopening at its Santa Mesa campus in December 2025. Use the university’s main campus and the Mabini Shrine name when asking for the visitor entrance."
-      },
-      {
-        "heading": "Take time to read the house itself",
-        "copy": "Look at the walls, openings and domestic scale before focusing on the displays about Mabini’s life. The house visit and campus access each deserve a check when planning a group trip."
-      }
-    ],
+    "sections": [],
     "faq": [
-      {
-        "question": "Is this Mabini’s shrine in Batangas?",
-        "answer": "Choose the Santa Mesa site on the PUP Main Campus. The shrine at Tanauan, Batangas is a different destination."
-      },
       {
         "question": "Which campus should I ask a driver for?",
         "answer": "Specify PUP Main Campus in Santa Mesa and say you are visiting the Mabini Shrine. PUP has other campuses."
-      },
-      {
-        "question": "Can I enter with a group without calling?",
-        "answer": "Check both shrine opening and campus visitor entry with PUP before bringing a group. Ask what identification and advance notice campus security needs."
       },
       {
         "question": "What should I look at besides the displays?",
@@ -835,24 +684,11 @@
     },
     "description": "Visit the historic waterworks museum in San Juan and distinguish the galleries from any separately controlled underground access.",
     "title": "Museo El Deposito Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Find the museum in the Pinaglabanan area",
-        "copy": "Use Museo El Deposito on Pinaglabanan Street. The NHCP identifies El Deposito as the historic reservoir of the Carriedo waterworks. Look for the museum signs inside the precinct."
-      },
-      {
-        "heading": "Start with how water reached Manila",
-        "copy": "Follow the exhibits about storage and distribution before asking about the underground structure. The story of how the reservoir served Manila is worth a visit on its own."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "Is a visit to the underground reservoir guaranteed?",
         "answer": "Ask museum staff about current access and route. Plan for the museum galleries even if underground access is unavailable."
-      },
-      {
-        "question": "How do I keep the driver from taking me to an unrelated museum?",
-        "answer": "Specify Museo El Deposito at Pinaglabanan in San Juan. Carriedo, the waterworks name, can also lead to a station in Manila."
       },
       {
         "question": "What should I ask about before bringing someone with limited mobility?",
@@ -889,21 +725,8 @@
     },
     "description": "Find the RCBC Plaza courtyard entrance to Yuchengco Museum and plan a Makati art visit around its schedule.",
     "title": "Yuchengco Museum Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Go through the RCBC Plaza courtyard",
-        "copy": "The museum is in RCBC Plaza at Ayala and Gil Puyat avenues. Follow the courtyard museum entrance when you arrive. RCBC Plaza describes the whole office complex and its other doors."
-      },
-      {
-        "heading": "Check the current exhibitions before you go",
-        "copy": "The collection and exhibitions give a reason to spend time here between other Makati stops. Open the museum’s visitor information before setting out for the day’s hours and any booking or access advice."
-      }
-    ],
+    "sections": [],
     "faq": [
-      {
-        "question": "Is the museum in the office tower lobby?",
-        "answer": "Follow the museum signs to the RCBC Plaza courtyard. Ask security to point out the entrance if you arrive at an office lobby."
-      },
       {
         "question": "Which day should I check before planning a weekend visit?",
         "answer": "The visitor information lists Monday through Saturday. Use that page for its latest notices before planning a Sunday or holiday trip."
@@ -943,21 +766,8 @@
     },
     "description": "Find the Baclaran shrine on Redemptorist Road and plan your visit around its Wednesday novena and market traffic.",
     "title": "Baclaran Church Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Pick the shrine entrance as your destination",
-        "copy": "Use the National Shrine of Our Mother of Perpetual Help, not just Baclaran market or the rail stop. Give yourself extra walking time when the roads around the shrine are busy."
-      },
-      {
-        "heading": "Choose Wednesday for the devotion",
-        "copy": "The shrine identifies Wednesday as its major novena day. Go then if you want to join the devotion, or choose a different day if you want more time to look at the church quietly."
-      }
-    ],
+    "sections": [],
     "faq": [
-      {
-        "question": "What should I search if Baclaran gives me many pins?",
-        "answer": "Use National Shrine of Our Mother of Perpetual Help on Redemptorist Road, Parañaque."
-      },
       {
         "question": "Which day draws the novena crowds?",
         "answer": "Wednesday is the shrine’s major novena day. Check the shrine’s posted schedule before choosing your service."
@@ -969,10 +779,6 @@
       {
         "question": "Where can we arrange pickup after a Wednesday visit?",
         "answer": "Choose a legal stop away from the busiest market approaches and send your driver the precise meeting point after you have walked there."
-      },
-      {
-        "question": "What if I need a quieter visit?",
-        "answer": "Pick a weekday other than Wednesday and check the Mass calendar for gaps. The church remains an active shrine."
       },
       {
         "question": "How do I continue to the waterfront?",
@@ -998,24 +804,11 @@
     },
     "description": "Find Ayala Museum at Greenbelt and choose between its dioramas, historical collections and temporary exhibitions.",
     "title": "Ayala Museum Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Go to Makati Avenue and De La Rosa",
-        "copy": "Use the museum name with Greenbelt when arranging a drop-off. The museum shop gives Makati Avenue corner De La Rosa Street as the museum address."
-      },
-      {
-        "heading": "Allow time for a few galleries",
-        "copy": "The dioramas give an overview of Philippine history across scenes. Follow the labels in sequence if you want a broad introduction, or choose an exhibition before buying admission if you have a specific interest."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "Is the museum at the same address as the online shop?",
         "answer": "The museum shop lists the Makati Avenue and De La Rosa corner at Greenbelt. For admission, use the museum’s visit information and enter at its signed doors."
-      },
-      {
-        "question": "What should I prioritise with limited time?",
-        "answer": "Choose the dioramas for a broad overview. If you want a specific gallery, confirm that it is open and included before booking."
       },
       {
         "question": "Can I show up for any exhibition with a general ticket?",
@@ -1054,19 +847,11 @@
     "title": "Star City Visitor Guide | Baywalk Manila",
     "sections": [
       {
-        "heading": "Choose the amusement-park entrance",
-        "copy": "Use Star City in the CCP Complex when arranging your ride. If you are coming from Manila Baywalk, leave a separate travel buffer for the southbound stretch of Roxas Boulevard."
-      },
-      {
         "heading": "Check your shortest rider first",
         "copy": "The park states that individual ride restrictions apply even to pass holders and lists Snow World separately. Compare eligibility and inclusions before purchasing for the group."
       }
     ],
     "faq": [
-      {
-        "question": "Can a child use every ride with a Star Pass?",
-        "answer": "Ride restrictions still apply. Check the rules of the rides your child wants before buying the pass."
-      },
       {
         "question": "Does the standard pass include Snow World?",
         "answer": "The park lists a separate combined option. Choose the pass with Snow World if that is part of your visit plan."
@@ -1109,10 +894,6 @@
     "title": "Manila Zoo Visitor Guide | Baywalk Manila",
     "sections": [
       {
-        "heading": "Use the zoo entrance in Malate",
-        "copy": "Set Manila Zoo on Adriatico near Quirino Avenue. A Malate pin alone can leave you near the waterfront, so confirm that the ride app shows the zoo before booking."
-      },
-      {
         "heading": "Select tickets for your group",
         "copy": "Use the zoo’s official form for the date and group you are taking. It distinguishes student, senior and PWD categories and links to guidelines. Bring the documentation required for any concession you select."
       }
@@ -1125,14 +906,6 @@
       {
         "question": "What if my drop-off says Quirino Station?",
         "answer": "Select Manila Zoo itself and use Adriatico at Quirino Avenue for the final approach. The station is a separate destination."
-      },
-      {
-        "question": "Can the kids feed the animals?",
-        "answer": "The zoo prohibits feeding the animals. Explain that rule to children before approaching the enclosures."
-      },
-      {
-        "question": "How should I prepare for hot weather?",
-        "answer": "Start with the exhibits your group most wants to see and pause in the shade. The zoo bars outside food and drinks, so plan a meal before or after."
       },
       {
         "question": "Do older pictures show the current layout?",
@@ -1161,32 +934,15 @@
     },
     "description": "Find the Our Lady of the Abandoned shrine in Santa Ana and plan a parish visit from the Pedro Gil approach.",
     "title": "Santa Ana Church Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Look for Our Lady of the Abandoned",
-        "copy": "The parish directory puts the shrine at New Panaderos and Pedro Gil streets. Use the dedication as well as Santa Ana in map searches, especially if coming from Ermita."
-      },
-      {
-        "heading": "Take in the patio before entering",
-        "copy": "Pause in the public approach to read the relation between the patio and the church. Plan a parish visit around services and ask a church attendant before entering any signed or restricted area."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "Which streets identify the correct church?",
         "answer": "Use New Panaderos at Pedro Gil Street in Santa Ana, Manila, and add National Shrine of Our Lady of the Abandoned to your search."
       },
       {
-        "question": "Where should I meet a group?",
-        "answer": "Agree on a point at the public approach away from the doors. Leave the main entrance clear for people arriving for Mass."
-      },
-      {
         "question": "Does the parish publish a feast date?",
         "answer": "The archdiocesan directory lists May 12. Ask the parish about the specific celebrations and road access if visiting around that date."
-      },
-      {
-        "question": "Can I go beyond the public worship area?",
-        "answer": "Ask the parish. Plan around the publicly accessible frontage and worship space unless a parish representative confirms more access."
       },
       {
         "question": "Is this in the Intramuros circuit?",
@@ -1216,16 +972,7 @@
     },
     "description": "Plan a visit to the World War II cemetery in Taguig, including the last admission time and help finding a named grave.",
     "title": "Manila American Cemetery and Memorial Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Start with the visitor building",
-        "copy": "Use the entrance on McKinley Road in Fort Bonifacio. Staff at the visitor building can help relatives locate graves and memorial inscriptions. Bring spelling and service information if you have it."
-      },
-      {
-        "heading": "Leave time for the memorial and grounds",
-        "copy": "Read the memorial before walking the rows if you want context for the names. Begin early enough to reach the paths and return before closing without rushing."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "How late can I enter?",
@@ -1271,28 +1018,11 @@
     },
     "description": "Find the National Library on T. M. Kalaw for rare documents in its Permanent Gallery or research in its reading rooms.",
     "title": "National Library of the Philippines Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Use the Kalaw frontage",
-        "copy": "Use the National Library of the Philippines on T. M. Kalaw, the address listed by the Professional Regulation Commission. Set it separately from the Rizal Park entrances and the national museums."
-      },
-      {
-        "heading": "Choose the gallery or reading room",
-        "copy": "The Permanent Gallery presents rare books, original documents and manuscripts. If you want to work with the collections, bring an ID to the ground-floor entrance, register for an NLP Client Stub or PVC ID and use the second-floor reading area."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "Is this the museum complex?",
         "answer": "Use the National Library on T. M. Kalaw Street. The National Museum galleries have different visitor entrances."
-      },
-      {
-        "question": "What do I need for the reading room?",
-        "answer": "Show a valid ID at the ground-floor entrance, register for a client stub or PVC ID, then use it at the second-floor reading room."
-      },
-      {
-        "question": "Can I visit just to see historical manuscripts?",
-        "answer": "Ask for the Permanent Gallery at the National Library. If you want to work with a particular rare item, request it through reader services in advance."
       },
       {
         "question": "Can I photograph or scan a book?",
@@ -1325,28 +1055,11 @@
     },
     "description": "Find the Espiritu Santo shrine on Rizal Avenue near Tayuman and plan an architectural stop around parish services.",
     "title": "Espiritu Santo Shrine Visitor Guide | Baywalk Manila",
-    "sections": [
-      {
-        "heading": "Use the Tayuman part of Rizal Avenue",
-        "copy": "The archdiocese lists the shrine at 1912 Rizal Avenue in Santa Cruz. The district has several churches, so use Espiritu Santo and the street number when booking a ride."
-      },
-      {
-        "heading": "Read the church beside the rail line",
-        "copy": "From a clear public spot, look at the church approach in relation to the raised railway. Wait until between services if your main aim is to look around the interior."
-      }
-    ],
+    "sections": [],
     "faq": [
       {
         "question": "Which part of Rizal Avenue should I aim for?",
         "answer": "Use number 1912 and Espiritu Santo Shrine in Santa Cruz. The Tayuman area narrows the search."
-      },
-      {
-        "question": "Is it the same as Santa Cruz Church on the plaza?",
-        "answer": "Santa Cruz Church is the Our Lady of the Pillar basilica by Plaza Santa Cruz. Espiritu Santo is farther north along Rizal Avenue."
-      },
-      {
-        "question": "What if I want to attend the novena?",
-        "answer": "The archdiocese identifies Wednesday for the novena. Ask the parish to confirm the time and whether there are special service arrangements."
       },
       {
         "question": "Where should I wait if a service is ending?",

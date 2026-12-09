@@ -1,0 +1,32 @@
+import visits from './nearby-visits.json';
+import gallery from './nearby-gallery.json';
+
+export type VisitDetails = {
+  operator: string;
+  source: string;
+  background: string;
+  historySource?: string;
+  observation: { heading: string; copy: string };
+  route: string;
+  photo: string;
+  faq: { question: string; answer: string }[];
+};
+
+export type GalleryPhoto = {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  author: string;
+  source: string;
+  license: string;
+  licenseUrl?: string;
+};
+
+const visitDetails: Record<string, VisitDetails> = visits;
+const galleryPhotos: Record<string, GalleryPhoto | undefined> = gallery;
+export function getNearbyVisit(slug: string) {
+  const visit = visitDetails[slug];
+  if (!visit) throw new Error(`Missing visitor details for ${slug}`);
+  return { ...visit, extraPhoto: galleryPhotos[slug] };
+}

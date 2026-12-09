@@ -24,7 +24,7 @@ map.searchParams.set('api', '1');
 map.searchParams.set('query', guide.mapQuery);
 map.searchParams.set('query_place_id', guide.mapPlaceId);
 ---
-<NearbyGuide name={guide.name} title={guide.title} description={guide.description} {canonical}
+<NearbyGuide slug={guide.slug} name={guide.name} title={guide.title} description={guide.description} {canonical}
   address={guide.address} city={guide.city} kind={guide.kind} map={map.href} photo={guide.photo} faq={guide.faq} {related}>
   {guide.sections.map(({ heading, copy }) => (
     <section>

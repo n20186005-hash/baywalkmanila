@@ -898,6 +898,7 @@ const tide = await getTideSnapshot(SITE.geo.latitude, SITE.geo.longitude);
           When visiting <strong>{ENTITY.fullName}</strong>, visitors can easily explore surrounding historical landmarks and points of interest, including <strong>{ENTITY.nearbyLandmark1}</strong> and <strong>{ENTITY.nearbyLandmark2}</strong>.
         </p>
       </div>
+      <a class="mb-6 inline-block font-medium text-ocean-deep underline" href="#nearby-visitor-guides">Browse all 31 nearby visitor guides ↓</a>
       <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
         {NEARBY_ATTR.map((n) => (
           <article class="card p-6 group flex flex-col">
@@ -1176,13 +1177,23 @@ const tide = await getTideSnapshot(SITE.geo.latitude, SITE.geo.longitude);
       <li><a class="underline" href="/paco-park/">Paco Park visitor guide</a></li>
     </ul>
   </section>
-  <section class="container-wide py-10" aria-labelledby="nearby-visitor-guides">
-    <h2 id="nearby-visitor-guides" class="font-display text-2xl text-ocean-deep">More places to visit from Manila Baywalk</h2>
-    {['Manila', 'Elsewhere in Metro Manila'].map((area) => (
+  <section id="nearby-visitor-guides" class="container-wide anchor-offset py-10" aria-labelledby="nearby-visitor-heading">
+    <h2 id="nearby-visitor-heading" class="font-display text-2xl text-ocean-deep">More places to visit from Manila Baywalk</h2>
+    <p class="mt-3 max-w-2xl text-ocean-mid">Use the individual guides for getting there, looking around and deciding what to visit next.</p>
+    <h3 class="mt-5 font-semibold text-ocean-deep">Intramuros and Paco</h3>
+    <ul class="mt-2 grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+      <li><a class="underline" href="/fort-santiago/">Fort Santiago</a></li>
+      <li><a class="underline" href="/casa-manila/">Casa Manila</a></li>
+      <li><a class="underline" href="/baluarte-san-diego/">Baluarte de San Diego</a></li>
+      <li><a class="underline" href="/museo-de-intramuros/">Museo de Intramuros</a></li>
+      <li><a class="underline" href="/manila-cathedral/">Manila Cathedral</a></li>
+      <li><a class="underline" href="/paco-park/">Paco Park</a></li>
+    </ul>
+    {['More places in Manila', 'Elsewhere in Metro Manila'].map((area) => (
       <div class="mt-5">
         <h3 class="font-semibold text-ocean-deep">{area}</h3>
         <ul class="mt-2 grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
-          {nearbyGuides.filter((guide) => (guide.city === 'Manila') === (area === 'Manila')).map((guide) => (
+          {nearbyGuides.filter((guide) => (guide.city === 'Manila') === (area === 'More places in Manila')).map((guide) => (
             <li><a class="underline" href={nearbyPath(guide.slug)}>{guide.name}</a></li>
           ))}
         </ul>
