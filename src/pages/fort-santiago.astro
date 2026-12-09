@@ -1,0 +1,31 @@
+---
+export const prerender = true;
+import BaseLayout from '../layouts/BaseLayout.astro';
+const url = 'https://baywalkmanila.com/fort-santiago/';
+const map = 'https://www.google.com/maps/search/?api=1&query=Fort+Santiago+Manila&query_place_id=ChIJvZ4MeBbKlzMRQ7CLeMYOQ80';
+const faq = [
+  ['Where is Fort Santiago?', 'The fort is on Santa Clara Street in Intramuros, Manila. Search for Fort Santiago specifically rather than using a general Intramuros destination.'],
+  ['When can I enter?', 'The Intramuros Administration publishes separate weekday and weekend schedules, with a last-entry cutoff. Check its hours page before leaving, particularly for an evening visit.'],
+  ['Is there an admission charge?', 'The administration lists regular and discounted admission. Check its current fee page and bring identification if you intend to request a concession.'],
+  ['What should I see first?', 'Start at the visitor center for orientation, then allow time for the fort grounds and Museo ni Rizal. Check the museum’s separate schedule before making it the focus of your visit.'],
+  ['Can I combine it with Baywalk?', 'Yes. Treat the fort and your chosen waterfront stretch as separate destinations; check the route and weather before travelling between them.'],
+  ['What should I bring?', 'Wear comfortable shoes and carry water and sun or rain protection for the outdoor grounds. Follow staff instructions and site signs.']
+];
+const schema = {'@context':'https://schema.org','@graph':[
+  {'@type':'WebPage','@id':url+'#page',url,name:'Fort Santiago visitor guide',description:'Plan a visit to Fort Santiago in Intramuros, with official hours, admission and directions.',inLanguage:'en-PH',about:{'@id':url+'#place'}},
+  {'@type':'TouristAttraction','@id':url+'#place',name:'Fort Santiago',hasMap:map,address:{'@type':'PostalAddress',streetAddress:'Santa Clara Street, Intramuros',addressLocality:'Manila',addressCountry:'PH'}},
+  {'@type':'FAQPage',mainEntity:faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))}
+]};
+---
+<BaseLayout title="Fort Santiago, Manila: Visitor Guide and Directions" description="Plan a visit to Fort Santiago in Intramuros, with official hours, admission and directions." canonical={url} ogTitle="Fort Santiago, Manila: Visitor Guide and Directions" ogDescription="Plan a visit to Fort Santiago in Intramuros, with official hours, admission and directions." ogImage="/gallery/fort-santiago-gate-2005.jpg" ogImageAlt="Fort Santiago gate in 2005">
+<article class="container-wide py-10 sm:py-14"><div class="max-w-3xl mx-auto">
+<nav aria-label="Breadcrumb" class="mb-6 text-sm"><a href="/" class="underline">Baywalk Manila</a> / Fort Santiago</nav>
+<header><span class="chip bg-sunset-orange/10 text-sunset-orange mb-4">Nearby Attractions · History</span><h1 class="font-display text-3xl sm:text-4xl font-semibold text-ocean-deep">Fort Santiago: a historic stop in Intramuros</h1><p class="mt-4 text-lg text-ocean-mid">Explore the fort grounds, orient yourself at the visitor center and plan a separate waterfront stop.</p></header>
+<figure class="my-8"><img src="/gallery/fort-santiago-gate-2005.jpg" width="1712" height="2288" alt="Fort Santiago gate photographed in 2005" class="w-full h-auto rounded-2xl"/><figcaption class="mt-3 text-xs">Fort Santiago gate, 2005. Photograph by Drumlanrig, <a class="underline" href="https://commons.wikimedia.org/wiki/File:Fort_Santiago_Gate.jpg">Wikimedia Commons</a>, public domain. Historical image; follow current site directions for entry.</figcaption></figure>
+<section class="mb-8"><h2 class="font-display text-2xl">Find the fort</h2><p class="mt-3">Fort Santiago is on Santa Clara Street in Intramuros. The Intramuros Administration manages the site and identifies a ticket booth and visitor center in its <a class="underline" href="https://intramuros.gov.ph/fs/">fort guide</a>. Use the fort’s name when planning transport; Intramuros covers a wider area.</p><a class="underline" href={map}>Open Fort Santiago on Google Maps ↗</a></section>
+<section class="mb-8"><h2 class="font-display text-2xl">Plan the visit</h2><p class="mt-3">The fort is a historic site with open grounds and a visitor center. The administration also identifies Museo ni Rizal inside the fort. Allow time for both if the museum is open on your chosen day; its schedule is separate from the fort’s.</p><p class="mt-3">Before leaving, check the administration’s <a class="underline" href="https://intramuros.gov.ph/hours/">current hours, last entry and fees</a> and its <a class="underline" href="https://intramuros.gov.ph/mnr/">Museo ni Rizal information</a>. Carry water and protection from sun or rain. For accessibility or a particular route through the grounds, contact the site before visiting.</p></section>
+<section class="mb-8"><h2 class="font-display text-2xl">Continue to the waterfront</h2><p class="mt-3">Pair the fort with a Baywalk visit if the weather and your schedule allow. Choose your waterfront destination before checking directions: Dolomite Beach and the Malate promenade are different stops.</p></section>
+<section><h2 class="font-display text-2xl">Visitor questions</h2><div class="divide-y divide-sand-warm border-y border-sand-warm">{faq.map(([q,a])=><details class="py-4"><summary class="font-medium cursor-pointer">{q}</summary><p class="mt-3">{a}</p></details>)}</div></section>
+<nav aria-label="Related guides" class="mt-10"><h2 class="font-display text-2xl">Continue planning</h2><p class="mt-3"><a class="underline" href="/">Baywalk waterfront guide</a> · <a class="underline" href="/intramuros/">Intramuros guide</a> · <a class="underline" href="/museo-pambata/">Museo Pambata</a> · <a class="underline" href="/casa-manila/">Casa Manila</a></p><p class="mt-3"><a class="underline" href="/manila-cathedral/">Manila Cathedral visitor guide</a></p></nav>
+</div></article><Fragment slot="jsonld"><script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script></Fragment>
+</BaseLayout>

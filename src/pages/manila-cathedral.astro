@@ -1,0 +1,24 @@
+---
+import NearbyGuide from '../components/NearbyGuide.astro';
+export const prerender = true;
+const faq = [
+  { question: 'Where is Manila Cathedral?', answer: 'Look for the cathedral facing Plaza Roma in Intramuros. If you are arranging a ride, use Manila Cathedral and Plaza Roma together to distinguish it from other churches in the district.' },
+  { question: 'How do I check the Mass schedule?', answer: 'Use the cathedral’s official schedule and look for notices for your date. Holiday and feast-day services may follow a separate timetable.' },
+  { question: 'Can my group arrange a tour?', answer: 'Use the cathedral’s official Tour Request form. Give the office your intended date and group size before setting an itinerary.' },
+  { question: 'What can I see from Plaza Roma?', answer: 'Look for the central rose window above the arched portals. You can appreciate the postwar facade from the square even when the interior is occupied.' },
+  { question: 'Which cathedral building am I seeing?', answer: 'The current cathedral was consecrated in 1958. Read the cathedral’s history before visiting to see which details architect Fernando Ocampo carried forward from its predecessor.' },
+  { question: 'What if a service or wedding is underway?', answer: 'Keep the entrance clear and ask an usher where visitors may stand. If sightseeing would interrupt the service, spend the time in Plaza Roma or continue to Fort Santiago.' },
+];
+---
+<NearbyGuide name="Manila Cathedral" title="Manila Cathedral Visitor Guide: Plaza Roma and Mass Schedule" description="Find Manila Cathedral from Plaza Roma, read its postwar facade and plan a visit around services." canonical="https://baywalkmanila.com/manila-cathedral/" address="Plaza Roma, Intramuros" kind="Church" map="https://www.google.com/maps/search/?api=1&query=Manila+Cathedral+Plaza+Roma+Intramuros&query_place_id=ChIJeWcu0hfKlzMRnYOqfe-gowY"
+  photo={{ src: '/gallery/manila-cathedral-2015.jpg', width: 3264, height: 2448, alt: 'Illuminated front of Manila Cathedral seen from Plaza Roma', author: 'Tw!zzt3d', source: 'https://commons.wikimedia.org/wiki/File:Manila_Cathedral_Front_Facade.jpg', version: '4.0', year: 2015 }}
+  {faq} related={[{ url: '/fort-santiago/', label: 'Fort Santiago' }, { url: '/museo-de-intramuros/', label: 'Museo de Intramuros' }]}>
+  <section>
+    <h2 class="mb-2 font-display text-2xl text-ocean-deep">Start in Plaza Roma</h2>
+    <p>Face the front of the cathedral from the square to see how the rose window and arched portals sit together. The cathedral’s <a href="https://www.manilacathedral.com.ph/eight.aspx" class="underline">own history</a> explains how Fernando Ocampo adapted features of the earlier building after its destruction in 1945. Look for the bronze doors and the ornament above them before going inside.</p>
+  </section>
+  <section>
+    <h2 class="mb-2 font-display text-2xl text-ocean-deep">Plan around worship</h2>
+    <p>The cathedral publishes distinct <a href="https://www.manilacathedral.com.ph/schedule.aspx" class="underline">Mass and office schedules</a>. Office hours do not establish sightseeing access. Check special notices, use its <a href="https://www.manilacathedral.com.ph/tour" class="underline">tour and contact page</a> for group arrangements, and follow staff directions at the doors.</p>
+  </section>
+</NearbyGuide>

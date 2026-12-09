@@ -12,6 +12,7 @@ import VisitorServices from '../components/VisitorServices.astro';
 import HistoryStories from '../components/HistoryStories.astro';
 import Stewardship from '../components/Stewardship.astro';
 import TopicLinks from '../components/TopicLinks.astro';
+import { nearbyGuides, nearbyPath } from '../data/nearby-guides';
 import { getWeatherSnapshot } from '../lib/weather';
 import { getTideSnapshot } from '../lib/tide';
 import {
@@ -1164,6 +1165,30 @@ const tide = await getTideSnapshot(SITE.geo.latitude, SITE.geo.longitude);
     </div>
   </section>
 
+  <section class="container-wide py-10" aria-labelledby="fort-guide-heading"><div class="rounded-2xl border border-sand-warm bg-white p-6 sm:p-8"><span class="chip bg-sunset-orange/10 text-sunset-orange mb-3">Nearby · History</span><h2 id="fort-guide-heading" class="font-display text-2xl text-ocean-deep">Explore Fort Santiago in Intramuros</h2><p class="mt-3 text-ocean-mid">Plan the fort, its visitor center and Museo ni Rizal as a separate stop from the waterfront.</p><a href="/fort-santiago/" class="inline-block mt-4 font-medium text-sunset-orange underline">Fort Santiago visitor guide →</a></div></section>
+  <section class="container-wide py-10" aria-labelledby="casa-guide-heading"><div class="rounded-2xl border border-sand-warm bg-white p-6 sm:p-8"><span class="chip bg-sunset-orange/10 text-sunset-orange mb-3">Nearby · Museums</span><h2 id="casa-guide-heading" class="font-display text-2xl text-ocean-deep">Explore Casa Manila</h2><p class="mt-3 text-ocean-mid">Plan a house museum visit in Intramuros before choosing your waterfront stop.</p><a href="/casa-manila/" class="inline-block mt-4 font-medium text-sunset-orange underline">Casa Manila visitor guide →</a></div></section>
+  <section class="container-wide py-10" aria-labelledby="baluarte-heading"><div class="rounded-2xl border border-sand-warm bg-white p-6 sm:p-8"><span class="chip bg-sunset-orange/10 text-sunset-orange mb-3">Nearby · History</span><h2 id="baluarte-heading" class="font-display text-2xl text-ocean-deep">Walk the grounds of Baluarte de San Diego</h2><p class="mt-3 text-ocean-mid">Plan an outdoor stop at the Intramuros bastion before heading to the waterfront.</p><a href="/baluarte-san-diego/" class="inline-block mt-4 font-medium text-sunset-orange underline">Baluarte de San Diego visitor guide →</a></div></section>
+  <section class="container-wide py-10" aria-labelledby="mdi-heading"><div class="rounded-2xl border border-sand-warm bg-white p-6 sm:p-8"><span class="chip bg-sunset-orange/10 text-sunset-orange mb-3">Nearby · Museums</span><h2 id="mdi-heading" class="font-display text-2xl text-ocean-deep">Explore Museo de Intramuros</h2><p class="mt-3 text-ocean-mid">Discover religious art and the reconstructed San Ignacio Church in the walled city.</p><a href="/museo-de-intramuros/" class="inline-block mt-4 font-medium text-sunset-orange underline">Museo de Intramuros visitor guide →</a></div></section>
+  <section class="container-wide py-10" aria-labelledby="more-local-sights">
+    <h2 id="more-local-sights" class="font-display text-2xl text-ocean-deep">Two historic stops inland</h2>
+    <ul class="mt-4 flex flex-wrap gap-4">
+      <li><a class="underline" href="/manila-cathedral/">Manila Cathedral visitor guide</a></li>
+      <li><a class="underline" href="/paco-park/">Paco Park visitor guide</a></li>
+    </ul>
+  </section>
+  <section class="container-wide py-10" aria-labelledby="nearby-visitor-guides">
+    <h2 id="nearby-visitor-guides" class="font-display text-2xl text-ocean-deep">More places to visit from Manila Baywalk</h2>
+    {['Manila', 'Elsewhere in Metro Manila'].map((area) => (
+      <div class="mt-5">
+        <h3 class="font-semibold text-ocean-deep">{area}</h3>
+        <ul class="mt-2 grid gap-x-6 gap-y-2 sm:grid-cols-2 lg:grid-cols-3">
+          {nearbyGuides.filter((guide) => (guide.city === 'Manila') === (area === 'Manila')).map((guide) => (
+            <li><a class="underline" href={nearbyPath(guide.slug)}>{guide.name}</a></li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </section>
   <TopicLinks />
 
   <slot name="footer">

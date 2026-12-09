@@ -1,0 +1,73 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+type Photo = {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  author: string;
+  source: string;
+  changed?: boolean;
+} & (
+  | { version: string; year: number; license?: never; licenseUrl?: never }
+  | { license: string; licenseUrl?: string; year?: number; version?: never }
+);
+
+interface Props {
+  name: string;
+  title: string;
+  description: string;
+  canonical: string;
+  address: string;
+  kind: 'Park' | 'Church' | 'Museum' | 'Zoo' | 'PerformingArtsTheater' | 'AmusementPark' | 'Cemetery' | 'LandmarksOrHistoricalBuildings' | 'Library';
+  city?: string;
+  map: string;
+  photo: Photo;
+  faq: { question: string; answer: string }[];
+  related: { url: string; label: string }[];
+}
+
+const { name, title, description, canonical, address, kind, city = "Manila", map, photo, faq, related } = Astro.props;
+const license = photo.license ?? `CC BY-SA ${photo.version}`;
+const licenseUrl = photo.licenseUrl ?? (photo.version && `https://creativecommons.org/licenses/by-sa/${photo.version}/`);
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebPage', '@id': canonical, url: canonical, name: title, description, inLanguage: 'en-PH', about: { '@id': canonical + '#place' } },
+    { '@type': ['TouristAttraction', kind], '@id': canonical + '#place', name, image: new URL(photo.src, canonical).href, hasMap: map, address: { '@type': 'PostalAddress', streetAddress: address, addressLocality: city, addressCountry: 'PH' } },
+    { '@type': 'FAQPage', mainEntity: faq.map(({ question, answer }) => ({ '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer } })) },
+  ],
+};
+---
+<BaseLayout {title} {description} {canonical} ogTitle={title} ogDescription={description} ogImage={photo.src} ogImageAlt={photo.alt}>
+  <article class="container-wide py-10 sm:py-14">
+    <div class="mx-auto max-w-3xl">
+      <nav aria-label="Breadcrumb" class="mb-6 text-sm"><a href="/" class="underline">Baywalk Manila</a> / {name}</nav>
+      <h1 class="font-display text-3xl font-semibold text-ocean-deep sm:text-4xl">{name}</h1>
+      <p class="mt-4 text-lg text-ocean-mid">{description}</p>
+      <figure class="my-8">
+        <img data-guide-photo src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} class="h-auto w-full rounded-2xl" />
+        <figcaption class="mt-3 text-xs">{photo.year && `${photo.year}. `}{photo.author}, <a class="underline" href={photo.source}>Wikimedia Commons</a>, {licenseUrl ? <a class="underline" href={licenseUrl}>{license}</a> : license}. {photo.changed ? 'Resized for display.' : 'Original file unchanged.'}</figcaption>
+      </figure>
+      <div class="space-y-7 text-ocean-mid">
+        <slot />
+        <p><a href={map} class="underline">Open {name} on Google Maps ↗</a></p>
+      </div>
+      <section class="mt-10">
+        <h2 class="mb-2 font-display text-2xl text-ocean-deep">Visitor questions</h2>
+        <div class="divide-y divide-sand-warm border-y border-sand-warm">
+          {faq.map(({ question, answer }) => <details class="py-4"><summary class="cursor-pointer font-medium">{question}</summary><p class="mt-3">{answer}</p></details>)}
+        </div>
+      </section>
+      <nav aria-label="Related guides" class="mt-10">
+        <h2 class="font-display text-2xl text-ocean-deep">Continue planning</h2>
+        <ul class="mt-3 flex flex-wrap gap-x-4 gap-y-2">
+          <li><a class="underline" href="/">Baywalk visitor guide</a></li>
+          {related.map(({url, label}) => <li><a class="underline" href={url}>{label}</a></li>)}
+        </ul>
+      </nav>
+    </div>
+  </article>
+  <Fragment slot="jsonld"><script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script></Fragment>
+</BaseLayout>

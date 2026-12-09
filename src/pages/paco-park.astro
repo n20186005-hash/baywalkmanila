@@ -1,0 +1,24 @@
+---
+import NearbyGuide from '../components/NearbyGuide.astro';
+export const prerender = true;
+const faq = [
+  { question: 'Where is Paco Park?', answer: 'The park manager lists it at HXJQ+99M, Belen, Paco, Manila. Use the Paco Park destination so your ride goes to the park rather than a general district pin.' },
+  { question: 'What are the park hours?', answer: 'The National Parks Development Committee lists 6 AM to 6:30 PM daily, including holidays. Check the park manager’s notices again before an early or late visit.' },
+  { question: 'What is the connection to José Rizal?', answer: 'Rizal was secretly buried here after his execution in 1896. Look for the marker for that first burial and distinguish it from the Rizal Monument in Luneta.' },
+  { question: 'Can I go inside the chapel?', answer: 'Saint Pancratius Chapel is within the grounds. Park hours do not establish chapel access. Check with the parish for services and follow directions if a ceremony is in progress.' },
+  { question: 'Can we arrange a formal photo shoot?', answer: 'Ask the National Parks Development Committee about the booking and photography rules for your type of shoot before bringing a crew or equipment.' },
+  { question: 'Can I visit with a stroller or wheelchair?', answer: 'Ask the park office which entrance and path suit your needs. To understand the former cemetery you can focus on the lower grounds rather than planning a circuit on top of the walls.' },
+];
+---
+<NearbyGuide name="Paco Park" title="Paco Park Manila Visitor Guide: Hours, Chapel and Rizal Marker" description="Explore Manila’s former Paco Cemetery, find the Rizal burial marker and plan an outdoor visit." canonical="https://baywalkmanila.com/paco-park/" address="Belen, Paco" kind="Park" map="https://www.google.com/maps/search/?api=1&query=Paco+Park+HXJQ%2B99M+Manila&query_place_id=ChIJCZYEzInJlzMR3mf_SZ0OMC8"
+  photo={{ src: '/gallery/paco-park-2014.jpg', width: 2272, height: 1704, alt: 'Saint Pancratius Chapel inside Paco Park in Manila', author: 'Dennisraymondm', source: 'https://commons.wikimedia.org/wiki/File:Paco_PArk_Chapel.JPG', version: '3.0', year: 2014 }}
+  {faq} related={[{ url: '/museo-pambata/', label: 'Museo Pambata' }, { url: '/rizal-park/', label: 'Rizal Park' }]}>
+  <section>
+    <h2 class="mb-2 font-display text-2xl text-ocean-deep">Read the old cemetery from the ground</h2>
+    <p>Start inside the walls and look at how the burial niches frame the open space around the chapel. The <a href="https://npdc.gov.ph/paco-park/" class="underline">park manager’s history</a> dates completion of the cemetery to 1822 and explains its links to José Rizal and the priests Gómez, Burgos and Zamora. Leave time to read the markers instead of treating the grounds only as a photo stop.</p>
+  </section>
+  <section>
+    <h2 class="mb-2 font-display text-2xl text-ocean-deep">Choose a separate waterfront stop</h2>
+    <p>Paco Park is in Paco, inland from Roxas Boulevard. After your visit, select Dolomite Beach or the Malate promenade as a separate map destination. For the park itself, use the <a href="https://npdc.gov.ph/contact-us/" class="underline">NPDC park hours and contact details</a> when planning access or asking about an event.</p>
+  </section>
+</NearbyGuide>

@@ -1,0 +1,36 @@
+---
+import NearbyGuide from '../../components/NearbyGuide.astro';
+import { nearbyGuides, nearbyPath, type Guide } from '../../data/nearby-guides';
+
+export const prerender = true;
+
+export function getStaticPaths() {
+  return nearbyGuides.map((guide) => ({
+    params: { attraction: guide.slug },
+    props: { guide },
+  }));
+}
+
+const { guide } = Astro.props as { guide: Guide };
+const canonical = new URL(nearbyPath(guide.slug), Astro.site).href;
+const related = guide.related.map((slug) => {
+  const place = nearbyGuides.find((candidate) => candidate.slug === slug);
+  return place
+    ? { url: nearbyPath(slug), label: place.name }
+    : { url: '/paco-park/', label: 'Paco Park' };
+});
+const map = new URL('https://www.google.com/maps/search/');
+map.searchParams.set('api', '1');
+map.searchParams.set('query', guide.mapQuery);
+map.searchParams.set('query_place_id', guide.mapPlaceId);
+---
+<NearbyGuide name={guide.name} title={guide.title} description={guide.description} {canonical}
+  address={guide.address} city={guide.city} kind={guide.kind} map={map.href} photo={guide.photo} faq={guide.faq} {related}>
+  {guide.sections.map(({ heading, copy }) => (
+    <section>
+      <h2 class="mb-2 font-display text-2xl text-ocean-deep">{heading}</h2>
+      <p>{copy}</p>
+    </section>
+  ))}
+  <p>Visitor information from <a class="underline" href={guide.source.url}>{guide.source.name}</a>.</p>
+</NearbyGuide>
