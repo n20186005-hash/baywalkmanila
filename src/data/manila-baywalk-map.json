@@ -1,0 +1,305 @@
+{
+  "description": "Choose five Manila Baywalk itineraries with a map, walking and taxi times, official ticket links, sunset stops and a day trip to Antipolo.",
+  "routes": [
+    {
+      "id": "heritage",
+      "code": "H",
+      "name": "Heritage",
+      "color": "#933b3e",
+      "time": "3–4 hours",
+      "start": "Fort Santiago",
+      "finish": "Baluarte de San Diego",
+      "intro": "Spend a morning inside the walls. This is the easiest half-day for first-time visitors who want to walk between historic sites.",
+      "tip": "Start with Fort Santiago before the courtyard heats up. Choose Tuesday–Friday to include Casa Manila with fewer weekend groups. On a Monday, spend longer at the fort and pass Casa Manila’s courtyard rather than counting on the museum.",
+      "planning": "Use the Intramuros Administration’s current hours and admission page before leaving. The fort, museum and bastion have separate entry arrangements.",
+      "sources": [
+        [
+          "Intramuros Administration hours and admission",
+          "https://intramuros.gov.ph/hours/"
+        ],
+        [
+          "Department of Tourism guide to Manila Cathedral",
+          "https://etourism.e.gov.ph/places/manila-cathedral"
+        ]
+      ],
+      "stops": [
+        [
+          "Fort Santiago",
+          "/fort-santiago/",
+          "50–75 min · early morning",
+          "Start at the Santa Clara Street gate. From Baywalk, budget about 15–35 min by taxi, depending on traffic.",
+          "Paid admission. Check the administration’s last-entry rules if you change this to an evening visit."
+        ],
+        [
+          "Manila Cathedral",
+          "/manila-cathedral/",
+          "15–25 min · midmorning",
+          "Walk 5–8 min from the fort gate to Plaza Roma.",
+          "Free for ordinary visits when open. Look at the doors and façade from the plaza if a service is in progress."
+        ],
+        [
+          "Casa Manila Museum",
+          "/casa-manila/",
+          "35–50 min · midmorning",
+          "Walk 5–10 min along General Luna Street toward the San Agustin complex.",
+          "Paid admission. The administration lists the museum as closed Mondays. Check its current admission page for the day you choose."
+        ],
+        [
+          "Baluarte de San Diego",
+          "/baluarte-san-diego/",
+          "25–40 min · before midday",
+          "Walk 7–12 min from Casa Manila to the Santa Lucia Street entrance.",
+          "Ticketed site. Check the separate last-entry time before coming later in the day."
+        ]
+      ]
+    },
+    {
+      "id": "green-spaces",
+      "code": "G",
+      "name": "Urban ecology",
+      "color": "#256541",
+      "time": "2½–3½ hours",
+      "start": "Arroceros Forest Park",
+      "finish": "Paco Park",
+      "intro": "Compare a riverside woodland, the open lawns of Luneta and a compact walled garden. Choose this route for shade, trees and unhurried stops.",
+      "tip": "Go on a weekday morning. Start under the canopy, cross the exposed lawns of Luneta before it gets hot and end with the short loop at Paco Park. Bring water for the street crossings.",
+      "planning": "Plan ordinary park visits independently. The main grounds of Rizal Park are free, and its ticketed gardens are optional. Check NPDC notices before travelling for a special event.",
+      "sources": [
+        [
+          "DENR on the Arroceros heritage trees",
+          "https://ncr.denr.gov.ph/news-events/denr-ncr-declares-new-heritage-tree-in-metro-manila/"
+        ],
+        [
+          "Department of Tourism guide to Rizal Park",
+          "https://etourism.e.gov.ph/places/rizal-park"
+        ],
+        [
+          "National Parks Development Committee park hours",
+          "https://npdc.gov.ph/contact-us/"
+        ]
+      ],
+      "stops": [
+        [
+          "Arroceros Forest Park",
+          "/nearby/arroceros-forest-park/",
+          "30–50 min · morning",
+          "Start at the Antonio Villegas Street gate near Lawton, a 5–10 min walk from LRT-1 Central Terminal.",
+          "Free public park. Use the marked paths and look for the Molave heritage trees identified by DENR."
+        ],
+        [
+          "Rizal Park (Luneta)",
+          "/rizal-park/",
+          "35–55 min · midmorning",
+          "Walk 20–30 min south from the forest gate via the City Hall and P. Burgos area. Use marked crossings toward the National Museum and Luneta.",
+          "Main grounds free. Allow extra time and check admission separately if you add the Japanese or Chinese garden."
+        ],
+        [
+          "Paco Park",
+          "/paco-park/",
+          "25–35 min · late morning",
+          "From Luneta’s Taft Avenue end, allow 15–25 min on foot via United Nations Avenue and General Luna Street toward Belen Street.",
+          "Use the public park entrance. NPDC lists daily visiting hours and provides contact details for access or event questions."
+        ]
+      ]
+    },
+    {
+      "id": "coast",
+      "code": "B",
+      "name": "Bayfront sunsets",
+      "color": "#14667c",
+      "time": "3–4 hours",
+      "start": "Dolomite Beach",
+      "finish": "SM By the Bay",
+      "intro": "Follow the west-facing shore south from Ermita to Malate, then take a short ride to a second waterfront in Pasay.",
+      "tip": "On a clear weekday, aim to be at the final seawall 45–60 min before sunset. Leave Malate early if a concert or mall event coincides with your visit. If traffic builds, stay at the Roxas Boulevard seawall for sunset.",
+      "planning": "The shoreline walk needs no advance purchase. Budget separately for paid rides or dining at the Pasay waterfront.",
+      "sources": [
+        [
+          "DENR on Dolomite Beach access and swimming",
+          "https://ncr.denr.gov.ph/news-events/denr-reopening-of-dolomite-beach-in-manila/"
+        ],
+        [
+          "National Historical Commission record for Malate Church",
+          "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-malate/"
+        ],
+        [
+          "Pasay City guide to SM By the Bay",
+          "https://pasay.gov.ph/tourism-spots/sm-by-the-bay-amusement-park/"
+        ]
+      ],
+      "stops": [
+        [
+          "Dolomite Beach",
+          "/dolomite-beach-guide/",
+          "25–40 min · mid-afternoon",
+          "Start at the marked Roxas Boulevard beach gate near the US Embassy, north of Malate.",
+          "Free when the enclosure is open. Check the current gate schedule and use the promenade if it is closed. Swimming is prohibited."
+        ],
+        [
+          "Malate Church and Roxas Boulevard seawall",
+          "/malate-church/",
+          "35–50 min · late afternoon",
+          "Walk south on the promenade about 15–25 min. Use a marked crossing near Remedios Street if you go inland to the church.",
+          "Free outdoor stop. Enter the church quietly if open between services, then return to the seawall for the bay view."
+        ],
+        [
+          "SM By the Bay",
+          "/sm-mall-of-asia/",
+          "45–75 min · sunset",
+          "Take a taxi or ride-hail from Malate to the Seaside Boulevard side of the Mall of Asia complex in Pasay, about 20–45 min in ordinary traffic.",
+          "The waterfront stroll is free. Rides and other private attractions have their own charges."
+        ]
+      ]
+    },
+    {
+      "id": "family",
+      "code": "F",
+      "name": "Family discoveries",
+      "color": "#76528b",
+      "time": "5–7 hours",
+      "start": "Manila Zoo",
+      "finish": "Manila Ocean Park",
+      "intro": "Make this a Friday or Saturday outing to fit the children’s museum into the middle of the day. Combine one easy outdoor visit with indoor stops.",
+      "tip": "Start at the zoo before the heat and allow for lunch, ticket checks and rest breaks. On Sunday, account for Museo Pambata’s afternoon opening. If children tire easily, choose the zoo and one indoor stop.",
+      "planning": "Check date options for Museo Pambata and Ocean Park before booking either. For the zoo, choose the right residency or concession category and carry any required ID.",
+      "sources": [
+        [
+          "Manila Zoo official tickets",
+          "https://www.manilazoo.ph/book-appointment"
+        ],
+        [
+          "Museo Pambata visitor information",
+          "https://www.museopambata.com.ph/getting-here"
+        ],
+        [
+          "Manila Ocean Park official tickets",
+          "https://manilaoceanpark.com/buy-tickets/"
+        ]
+      ],
+      "stops": [
+        [
+          "Manila Zoo",
+          "/nearby/manila-zoo/",
+          "90–120 min · morning",
+          "Start at the Adriatico Street gate in Malate. From LRT-1 Quirino, allow about 10–15 min on foot to the signed entrance.",
+          "Paid. Use the zoo’s official ticket form, and check the opening time for your date."
+        ],
+        [
+          "Museo Pambata",
+          "/museo-pambata/",
+          "60–90 min · around midday on Friday or Saturday",
+          "Take a taxi or ride-hail to Roxas Boulevard at South Drive in Ermita, about 15–30 min.",
+          "Paid. The museum lists walk-ins and advance booking. Check its shorter Sunday schedule before combining stops."
+        ],
+        [
+          "Manila Ocean Park",
+          "/manila-ocean-park/",
+          "90–150 min · early afternoon",
+          "Walk 10–20 min toward Quirino Grandstand and follow signs to the aquarium entrance. A short taxi is easier with tired children.",
+          "Paid. Check what your dated ticket includes and leave time before the last entry for the exhibits you want."
+        ]
+      ]
+    },
+    {
+      "id": "antipolo",
+      "code": "A",
+      "name": "Antipolo foothills",
+      "color": "#94521c",
+      "time": "7–9 hours from Manila and back",
+      "start": "Hinulugang Taktak",
+      "finish": "Pintô Art Museum",
+      "intro": "Trade the bay for the hills east of Metro Manila. This day trip pairs a waterfall viewpoint and pilgrimage town centre with sculpture gardens and contemporary art.",
+      "tip": "Aim for Tuesday–Friday. Start with the waterfall in daylight, have lunch near the cathedral and leave the museum in time for the return train. On a wet morning, allow for a shorter outdoor visit and use the signed viewpoints.",
+      "planning": "Use Pintô’s official pre-registration page for a dated visit. Check LRTA service notices and budget about 1½–2 hours each way between Manila and the hills, including rail waits and road transfers.",
+      "sources": [
+        [
+          "Rizal Province nature guide",
+          "https://rizalprovince.ph/pages/tourism-nature.html"
+        ],
+        [
+          "Rizal Province church and pilgrimage guide",
+          "https://www.rizalprovince.ph/pages/tourism-churches.html"
+        ],
+        [
+          "Pintô Art Museum pre-registration and visitor information",
+          "https://pintoartmuseum.ph/Pinto_Art_Museum/"
+        ],
+        [
+          "LRTA Line 2 service information",
+          "https://www.lrta.gov.ph/railway-operations/"
+        ]
+      ],
+      "stops": [
+        [
+          "Hinulugang Taktak",
+          "https://rizalprovince.ph/pages/tourism-nature.html",
+          "45–70 min · morning",
+          "From Baywalk, allow about 15–35 min by taxi to LRT-2 Recto, then ride about 40 min to Antipolo Station at Masinag. Allow another 20–40 min by taxi or ride-hail to the Taktak Road gate.",
+          "Main viewing area generally free. Check park notices for weather or maintenance restrictions and stay out of the waterfall basin."
+        ],
+        [
+          "Antipolo Cathedral",
+          "https://www.rizalprovince.ph/pages/tourism-churches.html",
+          "20–35 min · before lunch",
+          "Take a tricycle or taxi from the park toward the town centre, about 10–20 min.",
+          "Free for ordinary visits. Allow extra time for services or pilgrimages, and keep shoulder-covering clothing handy."
+        ],
+        [
+          "Pintô Art Museum",
+          "https://pintoartmuseum.ph/Pinto_Art_Museum/",
+          "75–120 min · early afternoon",
+          "Take a tricycle, taxi or ride-hail from the cathedral to the Grand Heights entrance, about 10–20 min. For Manila, allow 25–45 min by road back to Masinag before catching LRT-2 toward Recto.",
+          "Paid. Check the museum’s current admission and use its pre-registration form. Expect stairs and outdoor paths between galleries."
+        ]
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "What is the easiest route if I have only half a day?",
+      "Choose Intramuros for close-together stops and shade breaks, or pair Dolomite Beach with the Malate seawall for sunset. Skip the Pasay transfer if you have a fixed dinner or airport departure."
+    ],
+    [
+      "Can I follow all five routes without renting a car?",
+      "Yes. Walk most of the Intramuros and park legs. Use taxis or ride-hail for the longer city transfers, and combine LRT-2 with local road transfers for Antipolo. Leave a traffic buffer before timed tickets."
+    ],
+    [
+      "What works best with children if it rains?",
+      "Use Manila Ocean Park as the anchor and add Museo Pambata only when it is open and the children still have energy. Keep the zoo and waterfall for a day with better outdoor conditions."
+    ],
+    [
+      "Where should I watch sunset if the beach gate is closed?",
+      "Use the Roxas Boulevard promenade and seawall in Malate. It has a separate public approach. SM By the Bay is another west-facing option if you are already in Pasay."
+    ]
+  ],
+  "tips": [
+    [
+      "Heat and rain",
+      "For cooler outings, start with the December–February part of the dry season. During the rainy season, keep an indoor option and check the forecast before the seawall or waterfall.",
+      [
+        "PAGASA climate guide",
+        "https://www.pagasa.dost.gov.ph/information/climate-philippines"
+      ]
+    ],
+    [
+      "Tickets and timing",
+      "Start with the one place that sets your schedule. Save tickets and concession IDs on your phone. Build in time for lunch, admission checks and traffic before you book a second timed stop."
+    ],
+    [
+      "Transport and money",
+      "Bring small peso notes for local rides, market snacks and small entrances. Save gate locations offline, agree the fare before a tricycle ride and use marked street crossings.",
+      [
+        "Baywalk transport guide",
+        "/getting-there/"
+      ]
+    ],
+    [
+      "Documents and local etiquette",
+      "Keep separate offline copies of your passport, itinerary and insurance contacts. Check the entry requirements for your passport before travelling. Let services finish before photographing church interiors. Call 911 for emergencies.",
+      [
+        "Official emergency hotline information",
+        "https://ncr.dilg.gov.ph/dilg-leads-nationwide-campaign-for-unified-911-emergency-hotline/"
+      ]
+    ]
+  ]
+}

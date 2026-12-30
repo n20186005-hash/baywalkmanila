@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="575" viewBox="0 0 440 575" role="img" aria-labelledby="title description">
+  <title id="title">Manila Baywalk travel map</title>
+  <desc id="description">Four routes along Manila Bay and the nearby city districts, and a separate inset for the Antipolo foothills east of Manila. Lettered and numbered stops match the itinerary.</desc>
+  <rect width="440" height="575" rx="20" fill="#faf5e8"/>
+  <path d="M0 186 C40 179 66 180 74 199 C78 230 93 245 95 274 C109 307 116 341 131 370 Q149 403 149 443 L121 483 L122 513 L119 551 L120 575 H20 Q0 575 0 555 Z" fill="#d9edf0"/>
+  <path d="M0 186 C40 179 66 180 74 199 C78 230 93 245 95 274 C109 307 116 341 131 370 Q149 403 149 443 L121 483 L122 513 L119 551 L120 575" fill="none" stroke="#8ab5be" stroke-width="2"/>
+  <path d="M0 90 Q76 87 113 69 Q179 39 215 59 Q246 81 277 68 Q359 40 440 64" fill="none" stroke="#9bc8cc" stroke-width="8"/>
+  <path d="M28 373 Q50 365 73 373 M36 383 Q58 375 84 382 M20 442 Q41 434 65 441 M29 453 Q52 445 76 451 M31 504 Q49 496 76 503 M41 514 Q60 506 86 513" fill="none" stroke="#9ac4cd" stroke-width="2" stroke-linecap="round"/>
+  <g fill="#f0ead6" stroke="#d1b991">
+    <rect x="293" y="296" width="133" height="152" rx="11" stroke-dasharray="4 4"/>
+    <path d="M301 416 Q310 395 322 403 T349 405 T374 396 T420 398 M304 438 Q314 426 330 430 T359 418 T391 419 T420 420" fill="none"/>
+  </g>
+  <g fill="#284550" font-family="system-ui, sans-serif">
+    <text x="23" y="35" font-size="22" font-weight="700">Manila Baywalk</text>
+    <text x="23" y="56" font-size="13">Five routes at a glance</text>
+    <text x="282" y="47" font-size="13">Pasig River</text>
+    <path d="M403 127 V96 M397 104 L403 96 L409 104" fill="none" stroke="#284550" stroke-width="2" stroke-linecap="round"/>
+    <text x="403" y="88" text-anchor="middle" font-size="14" font-weight="700">N</text>
+    <text x="70" y="141" font-size="14">Intramuros</text>
+    <text x="275" y="115" font-size="14">Lawton</text>
+    <text x="230" y="184" font-size="14">Ermita</text>
+    <text x="301" y="254" font-size="14">Paco</text>
+    <text x="167" y="355" font-size="14">Malate</text>
+    <text x="163" y="521" font-size="14">Pasay</text>
+    <text x="29" y="339" font-size="14">Manila</text>
+    <text x="37" y="355" font-size="14">Bay</text>
+    <text x="359" y="319" text-anchor="middle" font-size="15" font-weight="700">Antipolo</text>
+    <text x="359" y="337" text-anchor="middle" font-size="11">East of Manila</text>
+    <text x="413" y="548" text-anchor="end" font-size="13">Schematic, not to scale</text>
+    <g text-anchor="middle">
+  <g stroke="#933b3e">
+    <path d="M146 99 Q152 114 169 128 Q170 144 157 160 L136 190" fill="none" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <circle cx="146" cy="99" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="146" y="103.6" fill="#933b3e" stroke="none" font-size="12.5" font-weight="700">H1</text>
+    <circle cx="169" cy="128" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="169" y="132.6" fill="#933b3e" stroke="none" font-size="12.5" font-weight="700">H2</text>
+    <circle cx="157" cy="160" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="157" y="164.6" fill="#933b3e" stroke="none" font-size="12.5" font-weight="700">H3</text>
+    <circle cx="136" cy="190" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="136" y="194.6" fill="#933b3e" stroke="none" font-size="12.5" font-weight="700">H4</text>
+  </g>
+  <g stroke="#256541">
+    <path d="M251 110 Q229 162 196 214 Q244 214 279 251" fill="none" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <circle cx="251" cy="110" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="251" y="114.6" fill="#256541" stroke="none" font-size="12.5" font-weight="700">G1</text>
+    <circle cx="196" cy="214" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="196" y="218.6" fill="#256541" stroke="none" font-size="12.5" font-weight="700">G2</text>
+    <circle cx="279" cy="251" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="279" y="255.6" fill="#256541" stroke="none" font-size="12.5" font-weight="700">G3</text>
+  </g>
+  <g stroke="#14667c">
+    <path d="M105 279 Q115 325 143 367 Q161 417 148 465 L137 515" fill="none" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <circle cx="105" cy="279" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="105" y="283.6" fill="#14667c" stroke="none" font-size="12.5" font-weight="700">B1</text>
+    <circle cx="143" cy="367" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="143" y="371.6" fill="#14667c" stroke="none" font-size="12.5" font-weight="700">B2</text>
+    <circle cx="137" cy="515" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="137" y="519.6" fill="#14667c" stroke="none" font-size="12.5" font-weight="700">B3</text>
+  </g>
+  <g stroke="#76528b">
+    <path d="M203 389 Q191 329 164 297 L139 251 Q118 232 89 224" fill="none" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <circle cx="203" cy="389" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="203" y="393.6" fill="#76528b" stroke="none" font-size="12.5" font-weight="700">F1</text>
+    <circle cx="139" cy="251" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="139" y="255.6" fill="#76528b" stroke="none" font-size="12.5" font-weight="700">F2</text>
+    <circle cx="89" cy="224" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="89" y="228.6" fill="#76528b" stroke="none" font-size="12.5" font-weight="700">F3</text>
+  </g>
+  <g stroke="#94521c">
+    <path d="M337 360 Q369 367 375 396 Q358 411 343 427" fill="none" stroke-width="4" stroke-dasharray="6 6" stroke-linecap="round"/>
+    <circle cx="337" cy="360" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="337" y="364.6" fill="#94521c" stroke="none" font-size="12.5" font-weight="700">A1</text>
+    <circle cx="375" cy="396" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="375" y="400.6" fill="#94521c" stroke="none" font-size="12.5" font-weight="700">A2</text>
+    <circle cx="343" cy="427" r="13" fill="#fffdf7" stroke-width="2.5"/>
+    <text x="343" y="431.6" fill="#94521c" stroke="none" font-size="12.5" font-weight="700">A3</text>
+  </g>
+    </g>
+  </g>
+</svg>

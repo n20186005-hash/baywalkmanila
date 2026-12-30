@@ -49,6 +49,14 @@ const breadcrumbItems = [
         {topic.title}
       </h1>
       <p class="text-ocean-mid leading-relaxed mt-4">{topic.intro}</p>
+      {topic.slug === 'things-to-do-manila-bay' && (
+        <a
+          href="/manila-baywalk-map/"
+          class="mt-4 inline-flex min-h-[48px] items-center font-semibold text-ocean-deep underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4"
+        >
+          Explore the Manila Baywalk map and five itineraries
+        </a>
+      )}
     </header>
 
     <!-- Sections -->

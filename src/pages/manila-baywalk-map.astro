@@ -1,0 +1,160 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ENTITY } from '../config';
+import guide from '../data/manila-baywalk-map.json';
+
+export const prerender = true;
+
+const title = 'Manila Baywalk Travel Map: 5 Itineraries';
+const canonical = new URL(Astro.url.pathname, Astro.site ?? ENTITY.domainUrl).toString();
+const faq = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: guide.faq.map(([question, answer]) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: { '@type': 'Answer', text: answer },
+  })),
+};
+---
+
+<BaseLayout disableAnalytics title={title} description={guide.description} canonical={canonical} ogTitle={title} ogDescription={guide.description}>
+  <article class="bg-white">
+    <div class="container-wide py-10 sm:py-14">
+      <nav aria-label="Breadcrumb" class="mb-6 text-sm text-ocean-mid">
+        <ol class="flex flex-wrap gap-x-2">
+          <li><a href="/" class="route-link">Baywalk Manila</a></li>
+          <li aria-hidden="true">/</li>
+          <li aria-current="page">Travel map</li>
+        </ol>
+      </nav>
+      <header class="max-w-3xl">
+        <h1 class="font-display text-3xl font-semibold leading-tight text-ocean-deep sm:text-5xl">{title}</h1>
+        <p class="mt-4 leading-relaxed text-ocean-mid">
+          Pick your day before picking your stops. Walk the walls of Intramuros or Manila’s city parks, follow the bay south for sunset, plan an outing with children or head east to Antipolo. Each route gives you the order, travel time and ticket details so you can budget for the day.
+        </p>
+      </header>
+
+      <section class="mt-8 grid items-start gap-6 md:grid-cols-2" aria-label="Map and route index">
+        <figure class="max-w-md rounded-2xl border border-sand-warm bg-sand-light p-3 sm:p-4">
+          <img
+            class="block h-auto w-full rounded-xl"
+            src="/manila-baywalk-routes.svg"
+            width="440"
+            height="575"
+            alt="Schematic map showing Intramuros and Lawton north of Ermita, Malate and Pasay, with Manila Bay on the west and an Antipolo inset east of Manila. The route index identifies every numbered stop."
+          />
+          <figcaption class="mt-3 text-sm text-ocean-mid">
+            Use the letters and numbers to match stops. Street crossings, station exits and gates are described in the itineraries below.
+          </figcaption>
+        </figure>
+        <nav aria-label="Itineraries on the map" class="rounded-2xl border border-sand-warm p-4 sm:p-6">
+          <h2 class="font-display text-xl font-semibold text-ocean-deep">Choose a route</h2>
+          <ul class="mt-3 space-y-4">
+            {guide.routes.map((route) => (
+              <li>
+                <a href={`#${route.id}`} class="route-link map-jump flex flex-wrap items-center gap-2 font-semibold">
+                  <span class="stop-code" style={`--route-color: ${route.color}`}>{route.code}</span>
+                  {route.name}
+                </a>
+                <p class="text-sm text-ocean-mid">{route.time} · {route.start} to {route.finish}</p>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </section>
+
+      <div class="mt-8 grid max-w-4xl gap-9">
+        {guide.routes.map((route) => (
+          <section id={route.id} class="anchor-offset min-w-0 border-t border-sand-warm pt-6">
+            <h2 class="font-display text-2xl font-semibold text-ocean-deep">{route.name}</h2>
+            <p class="mt-2 font-medium text-ocean-deep">{route.time} · {route.start} to {route.finish}</p>
+            <p class="mt-2 leading-relaxed text-ocean-mid">{route.intro}</p>
+            <ol class="mt-4 divide-y divide-sand-warm">
+              {route.stops.map(([name, href, duration, connection, access], index) => (
+                <li class="grid grid-cols-[2.6rem_minmax(0,1fr)] gap-2 py-3">
+                  <span class="stop-code self-start" style={`--route-color: ${route.color}`}>{route.code}{index + 1}</span>
+                  <div class="min-w-0">
+                    <h3 class="font-semibold text-ocean-deep"><a class="route-link" href={href}>{name}</a></h3>
+                    <p class="mt-1 text-sm font-medium text-ocean-mid">{duration}</p>
+                    <p class="mt-1 leading-relaxed text-ocean-mid">{connection}</p>
+                    <p class="mt-1 leading-relaxed text-ocean-mid">{access}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+            <p class="mt-4 rounded-xl bg-sand-light p-4 leading-relaxed text-ocean-mid">{route.tip}</p>
+            <p class="mt-4 leading-relaxed text-ocean-mid">{route.planning}</p>
+            <ul class="mt-2 flex flex-wrap gap-x-5" aria-label={`Official resources for ${route.name}`}>
+              {route.sources.map(([label, href]) => (
+                <li><a class="route-link map-jump inline-flex items-center py-2 text-sm" href={href}>{label}</a></li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+
+      <section class="mt-9 max-w-4xl border-t border-sand-warm pt-6" aria-labelledby="tips">
+        <h2 id="tips" class="font-display text-2xl font-semibold text-ocean-deep">Before you go</h2>
+        <dl class="mt-4 grid gap-4 sm:grid-cols-2">
+          {guide.tips.map(([label, recommendation, resource]) => (
+            <div class="rounded-xl border border-sand-warm p-4">
+              <dt class="font-semibold text-ocean-deep">{label}</dt>
+              <dd class="mt-1 leading-relaxed text-ocean-mid">
+                {recommendation}
+                {Array.isArray(resource) && <a class="route-link map-jump mt-1 flex items-center" href={resource[1]}>{resource[0]}</a>}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <section class="mt-9 max-w-4xl border-t border-sand-warm pt-6" aria-labelledby="faq">
+        <h2 id="faq" class="font-display text-2xl font-semibold text-ocean-deep">Frequently asked questions</h2>
+        <dl class="mt-4 divide-y divide-sand-warm">
+          {guide.faq.map(([question, answer]) => (
+            <div class="py-3">
+              <dt class="font-semibold text-ocean-deep">{question}</dt>
+              <dd class="mt-1 leading-relaxed text-ocean-mid">{answer}</dd>
+            </div>
+          ))}
+        </dl>
+        <a href="/things-to-do-manila-bay/" class="route-link map-jump mt-2 inline-flex items-center">More things to do around Manila Bay</a>
+      </section>
+    </div>
+  </article>
+  <script slot="jsonld" is:inline type="application/ld+json" set:html={JSON.stringify(faq)}></script>
+</BaseLayout>
+
+<style>
+  .route-link {
+    color: #1a5265;
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+    overflow-wrap: anywhere;
+  }
+
+  .route-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  .map-jump {
+    min-height: 48px;
+  }
+
+  .stop-code {
+    display: inline-flex;
+    min-width: 2.15rem;
+    min-height: 2rem;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0.35rem;
+    border: 1px solid var(--route-color);
+    border-radius: 2rem;
+    color: var(--route-color);
+    font-size: 0.85rem;
+    font-weight: 700;
+  }
+</style>

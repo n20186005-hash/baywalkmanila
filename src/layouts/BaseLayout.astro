@@ -10,12 +10,14 @@ interface Props {
   canonical?: string;
   ogTitle?: string;
   ogDescription?: string;
+  disableAnalytics?: boolean;
 }
 
 const DEFAULT_TITLE = `${ENTITY.fullName} (${ENTITY.shortName}) & Dolomite Beach: Free Entry, Hours & Sunset`;
 
 const {
   title = DEFAULT_TITLE,
+  disableAnalytics = false,
   description = SITE.description,
   ogImage = GALLERY.hero,
   ogImageAlt = `${ENTITY.fullName} - main view in ${ENTITY.city}, ${ENTITY.country}`,
@@ -84,21 +86,23 @@ const ogDescription = Astro.props.ogDescription ?? `Free-entry visitor guide to 
     <meta name="twitter:image" content={ogImageUrl} />
     <meta name="twitter:image:alt" content={ogImageAlt} />
 
-    <script is:inline define:vars={{ ga4Id: SITE.ga4Id }}>
-      (function () {
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ga4Id;
-        document.head.appendChild(s);
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', ga4Id, {
-          page_path: window.location.pathname,
-          anonymize_ip: true,
-        });
-      })();
-    </script>
+    {!disableAnalytics && (
+      <script is:inline define:vars={{ ga4Id: SITE.ga4Id }}>
+        (function () {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ga4Id;
+          document.head.appendChild(s);
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', ga4Id, {
+            page_path: window.location.pathname,
+            anonymize_ip: true,
+          });
+        })();
+      </script>
+    )}
 
     <script is:inline>
       if ('serviceWorker' in navigator) {
